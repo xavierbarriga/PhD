@@ -1,0 +1,544 @@
+
+
+
+
+
+
+GERENTE DE SEGURIDAD, SALUD,
+AMBIENTE, SOCIAL Y	ESTIÓN c:ORPORATIVO A.I. YACIIMIENTOS PETROLIFEROS FISCALES BOLIVIANOS
+Av. 16 de Julio Nº 40 (El Prado) Telf.: 2 2176300; Fax: 22373375
+Presente. -
+
+
+
+Ref.:	OBSERVACIONES AL ESTUDIO DE EVALUACIÓN DE IMPACTO AMBIENTAL-ANALÍTICO ESPECÍFICO (EEIA-AE) DE LA AOP: "PLANTA DE BIODIESEL I" YPFB CORPCDRACIÓN. MUNICIPIO SANTA CRUZ DE LA SIERRA, PROVINCIA ANDRÉS IBAÑEZ DEL DEPARTAMENTO DE SANTA CRUZ.
+
+
+De mi consideración :
+Mediante la presente, en atención a la nota de cite PRS-GSAC-202/2023 , en la cual presenta el Estudio de Evaluación de Impacto Ambiental (EEIA- - AE) de la AOP: "PLANTA DE BIODIESEL 1" YPFB CORPORACIÓN para su evaluación. Al respecto, se remite a continuación aspectos que deben ser aclarados, complementados y/o subsanados:
+
+CAPITULO 1: DESCRIPCION DEL PROYECTO
+1 .   En el punto 1 ANTECED6NTES DEL PROYECTO. Se describe el proyecto y no así sus
+antecedentes , como cuáles fueron las actividades previas, tanto técnicas, ambientales, legales , resultados de estudio de mercado u otros. Incluir la información referida al punto.
+2. En el punto 2. JUSTIFICACIÓN DEL PROYECTO. Se señala el cumplimiento del PDES 2021-2025. Ampliar la información con aspectos técnicos, ambientales, económicos y sociales que justifiquen el proyecto. Comple mentar.
+3. En el punto 3. OBJETIv9 s DEL PROYECTO. Dimensionar los objetivos con aspectos tales como la capacidad de producción esperada de la planta, así como de los sistemas que la componen . Complementar .
+4. En el punto 4 Ubicación del proyecto, indica: "El proyecto se encuentra ubicado (...)", la redacción da a entender que la AOP se encuentra en operación. Enmendar.
+5. En el punto 4 Ubicación del proyecto, incluir la superficie del predio. Complementar.
+6. En el mismo punto, completar la ubicación política descrita. Especificar el derecho propietario del predio a ser ocupado por la AOP.
+7. En el punto 5 Descripción del proyecto indica: "(...) en la siguiente tabla se detalla las
+actividades contempladas en cada una de las etapas del proyecto; las mismas podrán ser ajustadas de acuerdo al diseño final del proyecto:". Se aclara que tanto la identificación de impactos como el planteamiento de medidas ambientales deben considerar todas las actividades del proyecto a diseño final. Enmendar.
+8. En el mismo punto 5. Tabla 2 Actividades del proyecto, se agrupan dos actividades : Demolición y habilitación del terreno, considerando que se tratan de actividades con diferentes subactividades, se deberá detallar las mismas de manera independiente, esto con la finalidad de identificar todos los impactos ambientales de las mismas. Enmendar.
+9. En el punto 5. En la tabla 2 Actividades del Proyecto, se describen 4 etapas de la AOP , sin embargo, a lo largo del capítulo solo se describe el inciso A. Etapa de Ejecución, incluyendo actividades de otras etapas, mezclando la descripción de las etapas de operación, mantenimiento y abandono. Reestructurar el capítulo y corregir en el cuerpo y en el índice.
+1O. En la misma tabla, se identifica que no se considera la actividad de desmonte, haciendo referencia a lo establecido en las Actas de Consulta Pública. Incluir esta actividad o, caso contrario, justificar la mención del Acta.
+11. En el mismo punto 6. Inciso A. Etapa de Ejecución. Punto 2. Demolición y habilitación del terreno. Se describen las actividades de demolición y no así de la habilitación del terreno. Complementar.
+12. En el mismo punto 6. Inciso A. Etapa de Ejecución. Punto 3. Habilitación de infraestructura para servicios y oficinas. Menciona " La planta contará con toda la infraestructura requerida que permita desarrollar tocios los procesos, dicha infraestructura se encuentra descrita y desarrollada en los planos adjuntos." . Asimismo, se identifica que la sección de descripción del proyecto, etapa de ejecución, desde los incisos 5 al 11, se realiza una descripción de los procesos y operaciones unitarias necesarias para la obtención de biodiesel, lo cual no corresponde . En esta etapa debe realizarse la descripción de las actividades relacionadas a obras civiles, instalación de sistemas de abastecimiento de agua, instalación de sistemas de recolección/tratamiento de aguas residuales, construcción de laboratorio, instalación de sistemas de control contra incendios u otros sistemas/facilidades necesarias para la operación de la planta. Ampliar la descripción con las dimensiones, características principales, insumos, materiales, especificaciones técnicas y otras características constructivas. Enmendar y complementar .
+13. En el mismo punto 6, Inciso A. Etapa de Ejecución Punto 3. Habilitación de infraestructura para servicios y oficinas, se deberá indicar la ubicación georreferenciada de las facilidades, descritas en este punto, a ser implementadas para la ejecución del proyecto. Complementar.
+14. En el mismo punto 6, Inciso A. Etapa de Ejecución Punto 3, se menciona de manera general tanto las instalaciones necesarias para la ejecución del proyecto como de algunassecciones necesarias p9 ra las operaciones de la planta (laboratorio, talleres y áreas de mantenimiento). Se deberá realizar una discriminación entre  estos  aspectos considerando que dentro de la etapa de ejecución se debe considerar las actividades relacionadas a la construcción de la planta y dentro de la etapa de operación las facilidades y demás áreas necesarias para su funcionamiento.
+15. En el mismo punto 6, Inciso A. Etapa de Ejecución Punto 4. Perforación de pozos para suministro de agua, se deberá incluir los puntos georreferenciados de ubicación de los dos pozos previstos parJ la operación de la planta tanto en el cuerpo del documento como en el mapa adjunto en Jnexos, asimismo, se deberá justificar la perforación de 2 pozos respecto de la demand de agua para las operaciones de la planta y describir las características técnicas dimensiones previstas de los pozos. Complementar.
+16. En el mismo punto 6, Inciso A. Etapa de Ejecución  Punto 12. Procesos de pretratamiento y Punto 13. Producció de biodiésel, se deberá detallar las  operaciones  unitarias, procesos, además de irlcluir consumo de materia prima, insumos y materiales (agua, energía, combustibles, aditivos, sustancias químicas, entre otros). Asimismo, se deberá detallar las actividades auxiliares como laboratorio, áreas de almacenamiento de material, áreas de despacho db productos y subproductos, tanques  de  almacenamiento (capacidad, material), operación de los sistemas de tratamiento de agua, sistema de agua de enfriamiento, entre otros. Asimismo , se deberá incluir un diagrama de flujo y balance de masa de las etapas de operación y mantenimiento de tal manera que se identifique de manera clara las actividades, entradas y salidas de material, insumos,  residuos, descargas , entre otros. Enmendar y complementar.
+17. . Incluir un punto con la d¡escripción de los recursos naturales a ser aprovechados por el proyecto en todas sus etapas, incluyendo cantidades y procedencia. Incluir la estimación/proyección e cantidad de materia prima necesaria para el proceso de elaboración de biodiésel.
+18. En el mismo punto 6, se deberá incluir la descripción de la infraestructura a ser implementada en la planta,  incluyendo áreas e incluir layout de distribución  de la planta de todos los procesos y otros que permitan evaluar el proceso de manera secuencial. Se recomienda que la información plasmada en los layouts tenga una escala adecuada para su análisis . Complementar .
+19. En el mismo punto 6, se mencionan abreviaciones tales como ISBL, OSBL, B100, F&G que no indican la referencia de lo que se menciona. Enmendar.
+20. En el punto 7, Inversión del proyecto, se deberá incluir una tabla que desglose los costos por etapa y por componente. Complementar.
+21. En el punto 8, Cronograma  estimado del proyecto,  Tabla 3 para las etapas de operación y mantenimiento, la duración corresponde a 12 meses, entendiéndose como actividades paralelas y no secuenciales. Aclarar y corregir.
+22. En el punto 8, Cronograma estimado del proyecto, incluir la vida útil prevista para el proyecto. Complementar .
+23. En este capítulo se deberá incluir información de las fuentes de agua a ser aprovechadas en todas las etapas, volúmenes estimados de este recurso.
+24. Incluir un punto que describa la mano de obra prevista para el proyecto, desglosada por
+etapas y detallando si es mano de obra temporal, permanente, calificada, no calificada, etc.
+25. Incluir un punto que incluya el detalle de la tecnología, maquinaria, equipos a emplear por etapa de proyecto.
+26. Incluir información sobre el transporte de los productos a comercializar, si se hará por cisternas, duetos u otros medios y si está incluido en el proyecto. Complementar.
+27. Ampliar la información referida a la subestación eléctrica de la CRE, mencionada en el capítulo.
+28. Ampliar la información referente a los sistemas de distribución de nitrógeno, gas natural, aire, y otros, mencionados en el capítulo. Considerando los planos y elementos de seguridad.
+29. Ampliar la información respecto al sistema de recepción y almacenamiento de materias primas, considerando las características constructivas de los sistemas y el procedimiento detallado de cada uno.
+
+CAPÍTULO 2: LÍNEA BASE AMBIENTAL
+30. En el punto 2.2.2. Área de Influencia Directa. Se señala: "El terreno solo será compactado y nivelado, su condición natural podrá ser restituida" Debe incluir la perforación de pozos para suministro de agua, así como los riesgos de derrames en las etapas de ejecución, operación y mantenimiento principalmente. Complementar.
+31. En el mismo punto 2.2.2, indica: "Los recursos a utilizar corresponderán a los factores suelo y agua en mayor prioridad" y " No se excederán de las áreas de trabajo establecidas". Para el análisis de la definición de área de influencia directa se deberá considerar los lugares de extracción de áridos, disposición de residuos (escombros), gestión de residuos sólidos y líquidos, entre otros. Complementar.
+32. En el punto 2.2.3. Área de Influencia Indirecta, indica que uno de los criterios analizado corresponde a los límites del proyecto, donde indica: "Los límites son determinados por el tiempo, el espacio y el alcance que comprende las actividades de construcción de todas las áreas del proyecto". El análisis de áirE::a de influencia debe considerar no solamente las actividades de construcción, sino de todas las actividades de las demás etapas del proyecto, dado que se trata de una planta se deberá reformular este planteamiento considerando los posibles impactos a los factores aire, ruido, residuos sólidos, efluentes, seguridad (incendios, emergencias), entre otros. Replantear el radio de 500 metros considerando lo mencionado.
+33. El punto 2.2 Área de Influencia, debe tener coherencia con el punto 2.6. Análisis de la Sensibilidad Ambiental. Tanto en la redacción como en los mapas. Tomando en cuenta que el factor socioeconórlmico también debe considerarse y describirse en ambos análisis. Corregir .
+34. En el punto 2.3.1 Geología, se deberá mejorar la redacción, existen palabras juntas como:sufrir levantamientos, las formaciones, a loriente, entre otros. Se deberá hacer un controlde calidad de la información consultada, de tal manera que se pueda comprender lo reportado. Enmendar.
+35. En el mismo punto 2.3.1, se deberá incluir información de estudios geológicos del área de emplazamiento del próyecto, los cuales fueron necesarios para el diseño de la planta. Complementar.
+36. En  el  punto   2.3.2.   Geografía   y  relieve,   enfatizar   las   características  del  área   de emplazamiento del proyepto. Complementar .
+37. En el punto 2.3.3. Clasificación de los suelos, enfatizar las características del área de emplazamiento del proyebto. Complementar.
+38. En el punto 2.3.4. Evapotranspiración , temperatura y precipitación. Incluir la descripción de la evapotranspiración con datos de estaciones meteorológicas próximas a la AOP, incluir la ubicación de las estaciones meteorológicas respecto a la ubicación de la AOP para evaluar la pertinencia de la información. Complementar .
+39. En el punto 2.3.4. Evapotranspiración, temperatura y precipitación. En la tabla 1. Y en los subtítulos que se incluyen, incluir datos históricos de las variables climáticas que permita describir el comportamiento de dichas variables en más de 5 años comparativos. Mencionar la distancia a la AOP. Complementar .
+40. En el punto 2.3.5.1. Cuencas hidrográficas. incluir la información de la(s) microcuencas en las que se encuentran los ríos y quebradas descritos en el mapa hidrológico. Complementar.
+41. Incluir un punto que describa el abastecimiento de agua , con datos de volúmenes mensuales por tipo de agua requeridos por el proyecto y para el consumo humano, describiendo las fuentes de abastecimiento . Complementar.
+42. Para los recursos hídricos, se deberá incluir información de profundidad de la napa freática , balance hídrico (humedales), áreas de recarga de acuíferos (humedales) y otra información relevante que permita evaluar el estado actual de estos recursos con la finalidad de control el impacto del proyecto hacia los recursos mencionados.
+43. En el punto 2.4.1. Flora. Incluir informaciónde la vegetación existente dentro del área de emplazamiento y próxima al proyecto, precisando las principales especies de la vegetac ión natural u ornamental del relevamiento de campo. Asimismo, incluir la cantidad
+de árboles y especies I que serán retiradas para el emplazamiento del proyecto.
+Complementar.
+44. En el punto 2.4.2. Fauna. Incluir información de la fauna observada en zonas cercanas al proyecto, precisando las principales especies. Complementar.
+45. Se deberá incluir información acerca del estado de conservación de los humedales identificados dentro del mapa de influencia indirecta y directa, asimismo indicar si los mismos podrían ser afectados por el aprovechamiento de aguas subterráneas. Si bien los mismos no se encuentran dentro del área de influencia definida por la empresa, por tratarse de ecosistemas frágiles se deberá realizar una línea base ambiental (calidad y cantidad de agua) con la finalidad de controlar el posible impacto a darse por el aprovechamiento de aguas subterráneas.
+46. En el punto 2.5 Diseño de muestras y laboratorios, indica que se cuenta con informes de laboratorio de las proximidades del proyecto. Esta redacción daría a entender que no se realizaron toma de muestras en el área de emplazamiento del proyecto. Aclarar y enmendar.
+47. En el punto 2.5.2 Toma de muestras agua y suelo, se menciona que la muestra de agua fue obtenida de una fuente subterránea a través de 2 grifos. Se deberá aclarar si las mismas corresponden a los dos pozos de agua que se tiene previsto aprovechar para las operaciones de la planta. Si este fuera el caso se deberá aclarar este aspecto dentro del capítulo 2. Caso contrario se deberá incluir este pozo adicional en el mismo capítulo mencionado. Aclarar y enmendar.
+48. En el mismo punto 2.5.2, se deberá incluir la ubicación georreferenciada de los puntos de muestreo tanto para agua como suelo los cuales deben estar descritos en una tabla, además de ser incluidos dentro de un mapa que incluya la delimitación del área de emplazamiento del proyecto para su análisis. Complementar.
+49. En el mismo punto 2.5.2, en las tablas de los resultados obtenidos en las muestras de suelo, se cuenta con una columna que indica: "Rango recomendado(*)", sin embargo, no se puntualiza la norma utilizada para la evaluación de la calidad de suelo. Complementar.
+50. En el punto 2.6. ANÁLISIS DE SENSIBILIDAD AMBIENTAL. Se menciona que el análisis de sensibilidad se basa en la evaluación realizada sobre la influencia del proyecto reflejado al impacto que genera la implementación de actividades conforme lo descrito en el capítulo Identificación y Evaluación de los Impactos-Programa de Prevención y Mitigación. Sin embargo, en la Tabla 1O. Indicadores Ambientales agrupados por Factores Ambientales, no se incluye las emisiones de gases, olores, ruidos, generados principalmente en las etapas de ejecución y operación. Complementar
+51. En el punto 2.6. ANÁLISIS DE SENSIBILIDAD AMBIENTAL. En base a las tablas 10 y
+11, explicar porque los grados de sensibilidad media y baja se circunscriben a polígonos exactos correspondientes a la Refinería Palmasola y a otro polígono delimitado con precisión, pero no se incluyen áreas más cercanas a la AO, tales como predios vecinos. Explicar y/o corregir.
+52. En el punto 2.6. ANÁLISIS DE SENSIBILIDAD AMBIENTAL. En la viñeta que describe el color amarillo, señala que: "Un aspecto importante es la utilización recursos como el suelo y agua, los más influenciados por el proyecto" Sin embargo, de acuerdo a la descripción del proyecto, la utilización del suelo y agua, se limitan al predio destinado a la implementación de la Planta, descrito como el grado de sensibilidad alta. Aclarar o corregir.
+53. En el punto 2.6. ANÁLISIS DE SENSIBILIDAD AMBIENTAL. En la viñeta que describe el color verde, señala que: "La zona del proyecto se caracteriza por desarrollar actividades hidrocarburíferas lo cual!influye en la dinámica social local" Aclarar si en la superficie
+resaltada con color verdi en el Mapa de Sensibilidad Ambiental, es un área de actividad hidrocarburífera. Aclarar o corregir.
+54. . En el análisis de sensibilidad, incluir la información de las zonas de provisión de materia prima, como zonas de pr9ducción de oleaginosas, tanto en producción, reactivación como posible ampliación de la frontera agrícola . Complementar.
+55. El análisis de sensibilidad es muy general,  se deberá  complementar  el análisis por tipo de componente a ser afebtado, considerando la cleterminación de las áreas de influencia y las observaciones realizadas en esta nota.
+56. La tabla Nº 2 "Atributos Ambientales agrupados por factores Ambientales ", deben identificarse  los atributos que están relacionados  con la AOP y enumerarlos  de acuerdo a lo que corresponde y no colocar todos los que se encuentra en el Anexo Nº 1 de la Resolución Administrativa VMABCCGDF  Nº0028/2018  del Ministerio de Medio Ambiente y Agua . Enmendar.
+57. Complementar el capítulo con la tabla de identificación de la AOP y su descripción en relación a su entorno contemplado en el punto 3.1 (Descripción de la AOP) de la resolución administrativa Nº 0028/2018.
+58. En el punto 3.2.5 "Identificación de Impactos Ambientales (IIA)", menciona la tabla Nº 4.4., sin embargo, la misma no se encuentra en el presente capítulo, corregir de acuerdo a lo que corresponde.
+59. Se debe aclarar y justificar si las actividades correspondientes a: Implementación del sistema de pesaje para camiones cisterna; Implementación del sistema de Recepción de materias primas; Implementación del sistema de Almacenamiento de materias primas; Implementación del sistema de Despacho de productos y sub-productos  e Implementación de servicios  auxiliares,  procesos y sistemas complementarios no se van a realizar movimientos de tierra, siendo que dichas actividades conllevan a generar partículas suspendidas, evaluar la pertinencia de la incorporación del atributo "partículas suspendidas" para las actividades mencionadas y complementar donde corresponda.
+60. En el punto 3.2.5 Identificación de Impactos Ambientales (IIA), se deberá incluir los residuos, emisiones (aire/ruido) y otros contaminantes identificados dentro de los diagramas de flujo adjuntos, además de aquellos que se identifiquen a partir del balance de masa y diagrama de flujos solicitados. Complementar.
+61. En la tabla Nº 4 "Identificación de factores ambientales a ser impactados  por la AOP", para la actividad de "Perforación de pozos para suministro de agua", en el factor suelo no se identifica si existirá efectos negativos o positivos. Complementar.
+62. Aclarar y justificar por qué no se está considerando efectos al factor ecología, atributo paisajismo, en la etapa de ejecución, siendo que se va a modificar el paisaje en relación a situación actual del área de emplazamiento. Analizar la pertinencia del mismo y complementar si corresponde.
+63. Considerando que en el Capítulo 1, informa en el punto de antecedentes que se contará con servicios auxiliares , entre ellos está la interconexión al SIN de energía eléctrica, interconexión de gas natural, laboratorios , etc, estas actividades conllevan a impactos diferentes y específicos, por lo que las actividades que corresponde a la etapa de ejecución, operación , mantenimiento y abandono, deben ser específicas con el fin de realizar una identificación adecuada y pertinente de los impactos generados por las actividades realizadas por la AOP.
+64. Aclarar y justificar por qué para la etapa de mantenimiento no se está contemplando impactos al factor aire considerando que existirá personal que se trasladará a las instalaciones de la AOP para realizar los diferentes trabajos de mantenimiento.
+65. En la tabla Nº 5 "Identificación de Impactos Ambientales por etapas", la información de la columna "impacto " es general "deterioro de la calidad del aire", por lo que se requiere que sea específico de acuerdo a la actividad declarada y en función al factor y atributo identificado. Corregir .
+66. Aclarar y justificar qué relación tiene la actividad de "demolición y habilitación del terreno" con el impacto "variación de caudal por abastecimiento y consumo.
+67. Aclarar y justificar por qué para la actividad de "movilización de personal, equipos y materiales", se está considerando como impacto "pérdida de la estructura de suelo", siendo que de acuerdo a la descripción de actividades, indica "Los medios de transporte durante la movilización se realizarán vía terrestre, esto debido a que se cuenta con accesibilidad al área del proyecto".
+68. Para todos aquellos atributos relacionados con residuos sólidos, se requiere realizar la clasificación de acuerdo a sus características, en relación a lo establecido en la Resolución Ministerial Nº 432 del Ministerio de Medio Ambiente y Agua , en el cual la clasificación corresponde de la siguiente manera: residuos sólidos no peligrosos , residuos sólidos especiales y residuos sólidos peligrosos. Corregir donde corresponda .
+69. En la tabla Nº 5 "Identificación de Impactos Ambientales por etapas", para aquellos impactos relacionados  con residuos sólidos, en la columna  de impactos indicar cuales son los residuos que se va a generar producto de la actividad a realizar, ejemplo para residuos peligrosos (trapos empetrolados, pilas, toners, etc) y no colocar de manera general cómo se coloca por ejemplo para el código SU-02-26 "Contaminación de suelos por generación de residuos sólidos". Complementar y corregir.
+70. Aclarar y justificar cómo la actividad de "Implementación del sistema de Recepción de materias primas" genera la degradación progresiva del recurso suelo, aspecto que también es identificado para otras actividades como ser: Implementación del sistema de Almacenamiento de materias primas, Implementación del sistema de Despacho de productos y sub-productos y la Implementación de servicios auxiliares, procesos y sistemas complementarios .
+71. Aclarar y justificar por qué para la actividad de procesos de pretratamiento no se está considerando como efect la generación de aguas industriales considerando que la AOP contará con laboratorios, !sistemas de tratamiento de aguas, sistemas de lavado.
+72. En la tabla Nº 6 "ldenti ficf ción de impactos ambientales en el marco del D.S. 3549 Anexo C-1", los efectos deben ser desarrollados y no colocar de manera general "deterioro de calidad del aire".
+73. Para el código Al-01-02, se contempla como norma permisible el RASH, aspecto que debe ser aclarado y justificado considerando que el atributo está relacionado a la generación de gases de dombustión. Verificar la pertinencia de la misma y corregir donde corresponda.	
+74. Para todos aquellos impar   tas relacionados con gases de combustión por fuentes móviles
+contemplar como norma permisible el D.S. Nº 28139. Complementar donde corresponda.
+75. Aclarar y justificar qué relación tiene la norma permisible "RASH" con el atributo "efectos fisiológicos" y factor "ruido". Corregir en caso de que corresponda.
+76. Corregir la norma permisible "RASH" para el código AG-02-15 y para todos aquellos códigos en los cuales contemplen como atributo "Cambio de la calidad hídrica (pH, OD, DB05, DQO, coliformes fecales, aceites y grasas, nutrientes, metales, entre otros)", considerando que en dicha norma no existe parámetros de verificación para coliformes fecales, DBO, etc.
+77. Aclarar y justificar qué relación tiene los efectos "Pérdida de la estructura del suelo" "Degradación progresiva del recurso suelo" con la norma permisible "RASH", se requiere verificar la pertinencia de la misma y corregir donde corresponda.
+78. Corregir la norma permisible "RASH", para aquellos efectos que estén relacionados con el atributo "Ahuyentamiento y perturbación de la Fauna Silvestre", siendo que en el mismo no hace referencia lineamientos para el atributo identificado.
+79. Aclarar y justificar la norma permisible declarada para el código EC-02-35, además aclarar si en el área de inf  l uencia del proyecto se cuenta con bosques o tierras forestales, considerando que el objetivo de la norma declarada para tal código es "normar la utilización sostenible y la protección de los bosques y tierras forestales ..."
+80. En términos generales, se requiere revisar minuciosamente cada una de las columnas de
+la tabla de identificación de impactos, siendo que debe existir una relación estrecha entre cada columna y corregir donde corresponda.
+81. Siendo que la AOP contará con la implementación de una subestación eléctrica, se debe considerar efectos por el mantenimiento de transformadores, posible derrame de aceites dieléctricos, etc. Complementar donde corresponda.
+82. En la tabla de identificación de impactos, se debe contemplar efectos por posibles contingencias, estos efectos deben estar relacionados con lo declarado en el análisis de riesgos y plan de contingencias. Complementar donde corresponde.
+83. Se observa que en la predicción de impactos se presenta únicamente el resumen de los códigos asignados e identificados en el capítulo 3, aspecto que no corresponde. En este punto deberá presentarse el cálculo estimativo de los impactos generados considerando que estos deben ser medibles en magnitud o espacio, como por ejemplo para el factor suelo atributo residuos sólidos debe presentarse una estimación de cantidad de generación por tipo o en el factor ruido debe señalar cuánto será el nivel de ruido que se generará, todos estos valores deben responder a cálculos estimados. Enmendar el capítulo considerando todos los efectos identificados en el capítulo 3 y bajo los lineamientos del artículo 23 inciso d) del Heglarnento de prevención y control Ambiental.
+
+CAPÍTULO 5: ANÁLISIS DE RIESGOS Y PLAN DE CONTINGENCIAS
+84. Revisar y corregir el índice, se identifican puntos que no corresponden al mismo.
+85. En el punto 8, se identifica que la temática del cronograma de capacitaciones no hace referencia a Seguridad, salud ni medio ambiente. Corregir.
+86. Si bien se detalla la metodología de la identificación de peligros y evaluación de riesgos,
+llegando a determinar los riesgos más significativos, se debe incluir la determinación de controles o de lo contrario el plan ele preparación y respuesta ante emergencia a implementarse mencionado en el capítulo que incluya los controles o acciones respectivas para los riesgos de las diferentes actividades de la AOP.
+87. La evaluación de riesgos debe tener coherencia con las etapas y actividades definidas en el capítulo 1. Revaluar en función a lo anteriormente descrito.
+88. En el desarrollo del capítulo se menciona a una "Brigada de emergencias", describir su conformación, responsabilidades, capacidades, etc.
+89. En el punto 25.5, incluir simulacros de incendios, explosiones, derrames y otros en un cronograma tentativo.
+
+CAPÍTULO 6: EVALUACIÓN DE IMPACTOS
+90. En el punto 6.2 Evaluación del impacto ambiental, en la tabla 2 Clasificación de la parametrización del tiempo, considera un tiempo máximo de 300. Se deberá explicar la justificación técnica de la determinación de estos valores, considerando que conforme a cronograma del proyecto, las etapas presentan valores mayores a 300 días. Asimismo, en las tablas se deberá incluir las unidades de tiempo consideradas. Aclarar y corregir.
+
+CAPÍTULO 7: PROPUESTA DE MEDIDAS DE MITIGACIÓN
+91. Para el desarrollo de este capítulo deberán considerarse las observaciones realizadas en el capítulo 3 de identificación de impactos y el capítulo 8 de Programa de Prevención y Mitigación y Estimación de costos de las medidas , siendo que todos los datos deben llevar una relación y deben ser trazables .
+92. En el punto 7.2.2 Medid1 s para el control del exceso de emisiones atmosfér icas indica que "El equipo y maquinaria deben estar sujetos a un mantenimiento periódico de acuerdo a las especificaciones tJ cnicas .", sin embargo en el capítulo 8 se cuenta como única
+medida "control de emisibnes atmosféricas a fuentes fijas y móviles", aspecto que debe ser enmendado considerando que estos capítulos deben llevar una correlación.
+94. En el punto 7.2.4 Medidas para el control de ruido indica "Mantenimiento periódico,  a fin de garantizar una combustión completa de los equipos pesados y livianos..." aspecto que no tiene relación con el tJ ctor ruido. Aclara.r y/o enmendar.
+95. Se observa que algunas rhedidas preventivas no tienen relación con el atributo en estudio como por ejemplo "Medi as preventivas de erosión" se tiene como medida "Regado de caminos para evitar la emisión y/o suspensión de partículas ..." aspecto que no corresponde , realizar una revisión de todo el capítulo considerando que cada medida preventiva planteada debe llevar una relación estrecha con el atributo sujeto a evaluación.
+96. En el punto 7.2.7 Ecología (Paisajismo - Flora) debe hacer mención a la realización de un censo arbóreo y contemplar todas las acciones a ser consideradas como medidas de prevención y/o mitigación para la no afectación a la vegetación presente en el terreno.
+97. En el punto 7.2.10 con respecto a sustancias peligrosas debe considerarse todas aquellas medidas para el manejo (Manipulación, almacenamiento, etc) de las  sustancias peligrosas.
+98. Se observa que el desarrollo del capítulo no es uniforme, es decir, se presenta una descripción en algunos casos por factor y en otras por medidas de prevención, el capítulo debe ser reestructurado considerando que debe llevar un orden, Enmendar.
+99. En el punto 7.3.2.5 Tratamiento de efluentes deberá ser ampliado considerando los efluentes deben ser sujetos a monitoreo considerando los parámetros de calidad según el tipo de calidad agua residual corresponda. En este entendido las medidas de mitigación y prevenc ión deben ser domplementadas .
+1OO.	En el punto 7.3.2 se deberá ampliar el detalle de las medidas preventivas y de mitigación contempladas para el factor.
+1O1.	En el título Nº 7.3 Planes y programas de control ambiental deberá incluir todos aquellos planes y programas contemplados en el EEIA-AE, considerando que  el desarrollo debe contemplar las medidas de prevención y mitigación y sus aspectos más importantes complementar .
+102. Se observa en el capítulo que la numeración de los títulos no es correlativa, enmendar .
+
+CAPÍTULO 8: PPM
+103. En el punto 8.2 Presupuesto, Tabla ·1, se presentan valores de costos de seguimiento en Bs. La tabla debe contar con información del costo de la aplicación/implementación de las medidas de prevención y mitigación propuestas. El costo de seguimiento corresponde a la implementación del PASA. Asimismo, se deberá aclarar si los costos reportados corresponden a valores mensuales, anuales o durante la duración de la etapa. Enmendar y complementar.
+104. En el punto 8.4 Cronograma, Tabla 2, se deberá corregir la duración de las etapas de operación y mantenimiento (12 meses), conforme al tiempo proyectado para el funcionamiento de la planta.
+105. En el punto 8.5 Matrices de Prevención y Mitigación, Tabla 3, se identifica la agrupación de impactos en el planteamiento de medidas de prevención y mitigación. Se deberá justificar esta práctica considerando que si bien algunas actividades presentan el mismo impacto, la magnitud del mismo es diferente. Como ejemplo, para la actividad de movilización de personal, equipos y materiales la dispersión de partículas es diferente a la ejecución de la actividad de demolición y habilitación del terreno, por lo que agrupar este impacto no es válido. Se deberá evaluar la pertinencia de esta agrupación considerando lo mencionado. Enmendar.
+106. En el mismo punto 8.5 y tabla 3, para los impactos cuyo atributo corresponde a: Generación de gases, se deberá complementar la medida propuesta con la ejecución de mantenimiento preventivo a fuentes fijas y móviles.
+107. En el mismo punto 8.5 y tabla 3. para E I impacto con código Al-02-01, se deberá complementar la medida de propuesta considerando la generación de material particulado por la demolición de las infraestructuras existentes. Complementar.
+108. En el mismo punto 8.5 y tabla 3, para los impactos cuyo atributo corresponde a Efectos fisiológicos (ruido), se deberá complementar la medida propuesta con la ejecución de mediciones de ruido ambiental y ocupacional, como parte de evaluar el tipo de EPP auditivo adecuado para mitigar el impacto identificado.
+109. En el mismo punto 8.5 y tabla 3, para los impactos cuyo atributo corresponde a Variación de caudal, se propone como medida el "Aprovechamiento del caudal necesario para las actividades, a fin de mantener el rendimiento de las fuentes de abastecimiento (menor al 10%). Se deberá complementar la medida con la identificación de la fuente a ser aprovechada.
+í í O.	En el punto anterior, justifique la medida propuesta, siendo que en la descripción del proyecto no se menciona la extracción de agua de cuerpos superficiales.
+111. En el mismo punto 8.5 y tabla 3, para los impactos cuyo atributo corresponde a Cambio de la calidad hídrica, se deberá indicar el tipo de efluente y el tipo de sistema de tratamiento a ser implementado.
+112. En el mismo punto 8.5 y tabla 3, Etapa de ejecución, para los impactos cuyo atributo corresponde a Residuos peligrosos, la medida propuesta indica: "Habilitar un área adecuada para el a/macer  amientotemporal de combustibles  líquidos con una capacidad del 110% del volumen ae/ tanque de mayor dimensión (Art. 31 RASH)". La medida planteada no se encuentrb relacionada al atributo, dado que los combustibles líquidos no son considerados como / residuos peligrosos, sino como sustancias peligrosas y el manejo/almacenamiento puede derivar en la contaminación del suelo/agua, entre otros. Revisar y enmendar. J
+113. En el mismo punto 8.5 y tabla 3, se deberá plantear medidas conforme al tipo de residuo que se genere có nsiderando cada una de las actividades, los cuales deben ser los mismos a los contem lados dentro de::I Plan de Manejo de Residuos.
+114. En el mismo punto 8.5 y tabla 3, para los impactos cuyo atributo corresponde a residuos sólidos, la m dicta planteada es muy general. Se deberá realizar una clasificación de los residuos a ser generados para cada una de las etapas y en función del tipo de residuo se cte9erán establecer medidas específicas. La medida debe contener información de todas las acciones a ser asumidas por la empresa para la mitigación del impacto. Complementar.
+115. En el mismo punto 8.5 y tabla 3, para los impactos cuyo atributo corresponde a residuos líquidos, se deberá indicar el tipo de efluente y el tipo de sistema de tratamiento a ser implementado . Complementar.
+116. En el mismo punto 8.5 y tabla 3, las medidas planteadas: "Se debe lograr la intervención al mínimo dJ desbroce y limpieza para las actividades e implementación de instalaciones" (Suelo - Erosión), "Se debe lograr la utilización de áreas intervenidas y/o el área mínima requerida para las instalaciones" (Suelo - Compactación), no especifican las acciones puntuales a ser implementadas por la empresa para la prevención/mitigación del impacto. Se deberá replantear las medidas indicando de manera específica las acciones a ser ejecutadas en relación al impacto identificado. Enmendar.
+117. En el mismo punto 8.5 y tabla 3, para el impacto con código EC-02-35, la medida planteada no especifica las acciones puntuales a ser implementadas por la empresa para la prevención/mitigación del impacto. Conforme al registro fotográfico adjunto, se identifica que al área de emplazamiento del proyecto la existencia de vegetación y árboles , por lo que la medida planteada debe especificar las acciones a ser ejecutadas en relación al impacto identificado y al estado actual del área. Complementar.
+118. En el mismo punto 8.5 y tabla 3, para el factor Socioeconómico, se identifica que se plantean medidas para la mitigación y prevención de impactos positivos (Dinamización de la economía local, Generación de fuentes de trabajo). Se deberá aclarar este aspecto y enmendar.
+119. En el mismo punto 8.5 y tabla 3, para el factor Socioeconómico, atributo estilo de vida, se deberá especificar de manera puntual las actividades contempladas dentro del código de conducta de YPFB que mitiguen/prevenganel impacto identificado.
+120. En el mismo punto 8.5 y tabla 3, para el factor Salud, atributo Salud Ocupacional, se plantea como medida la ejecución de un diagnóstico médico, se deberá complementar con medidas complementarias tales como: seguro médico, contar con personal médico u otro que permita mitigar el impacto identificado (efectos fisiológicos por accidente/enfermedades laborales). Enmendar.
+121. En el mismo punto 8.5 y tabla 3, para el factor Salud, atributo Seguridad Industrial,
+se deberá complementar la medida con ia ejecución de simulacros, capacitaciones en temas de seguridad y salud ocupac iona l. Para la etapa de operación se deberá incluir los sistemas contra incendios y otras acciones consideradas dentro del plan  de contingencias, conforme al análisis de riesgos. Complementar.
+122. En el mismo punto 8.5 y tabla 3, para el factor Salud, atributo Sustancias Peligrosas, se deberá complementar la medida planteada con acciones de prevención de derrame de sustancias , manejo inadecuado de sustancias y riesgos identificados dentro del Análisis de riesgo planteado.
+123. En el mismo punto 8.5 y tabla 3, para la etapa de operación, para los residuos peligrosos, se deberá incluir aquellos que se generen dentro del laboratorio, sustancias químicas degradadas y residuos generados durante el proceso de obtención de biodiesel conforme al diagrama de flujo y balance ele masa. Complementar.
+
+CAPÍTULO 9: IMPACTOS SOCIOECONÓMICOS
+124. El capítulo deberá incorporar inicialmente los datos socioeconómicos actualizados principalmente del departamento de Santa Cruz (Población, demografía, producción, cultura, etc.). Complementar .
+125. En el punto 9.1. (Identificación de las actividades a ser impactadas por la AOP en el factor socio económico). Enmendar la redacción del título.
+126. En este mismo punto (9.1.) Tabla N° 2 se menciona como título "Identificación de Impactos Ambientales ... ". Enmendar este aspecto en virtud a que el capítulo está orientado únicamente al factor socio económico.
+
+CAPÍTULO 10: ANÁLISIS COSTO BENEFICIO
+127. Carece de información cuantitativa y no se efectúa el cálculo costo/beneficio. Complementar todo el capítulo.
+128. En el punto 10.1. (1ntroducción) st1 deberá incluir información relativa a la cantidad de diésel que nuestro país importa cada gestión y cuánto representa este costo. Complementar .
+129. En este mismo punto (10.1.) se indica "La capacidad de producción  aproximada de la planta será de 1500 BPSD (barriles por día operativo); la unidad cubrirá parcialmente las necesidades de Diésel Oíl del país.". Al respecto, con la información solicitada en la observación Nº 4, se podría establecer datos aproximados y/o porcentajes que  el proyecto aportará para la disminución en la importación de este combustible. Complementar .
+130 .	En este mismo punto (10.1.) se deberá incorporar información relativa a la capacidad de producció1 aproximada que se tiene principalmente en Santa Cruz de "Aceite vegetal" y de "Aceites usados de cocina" que son la materia prima del proyecto.
+131. En este mismo Junto (10.'I.)  incluir  información  relacionada  a  la "Seguridad alimentaria" en nuestro país haciendo énfasis en la producción de oleaginosas y que este aspecto no repercutirá e la ampliación de la frontera agrícola. Complementar .
+132. En el punto 10.2. (Análisis Costo-Beneficio) con la producción estimada de biodiesel , se deberá informar el lapso de tiempo aproximado en el que se recuperará la inversión efectuada. 1
+133. En este mismo punto (10.2.) se deberá incorporar un análisis de la fórmula Beneficio/Costo: B/C=lngresos netos/Costos de Inversión
+134. En este mismo punto (10.2.) se incluye la Tabla Nº 1 (Cronograma) en la misma que las etapas de  Operación  y  Mantenimiento  tienen  una  duración  de  12  meses. Enmendar haciendo refe encia a la vida útil del proyecto.
+135. En este mismo punto (10.2.) y rnisrna Tabla Nº 1, se deberá incorporar un columna de presupuesto aproxim do para cada una de las actividades. Complementar.
+
+CAPÍTULO 11: PASA
+136. En el punto 6 (Plan de Aplicación y Seguimiento Ambiental) los parámetros de verificación deben presentarse  de forma  individual,  tangible y/o medible para cada una de las medidas de prevención y mitigación identificadas. Por Ej. en la etapa de Ejecución para el impacto Nº 1 del factor Socioeconómico se presenta el parámetro de verificación "Capacitación del personal sobre el código de conducta" para la medida "Cumplimiento estricto del código de conducta de YPFB", aspecto que no tiene relación. Enmendar en este impacto y donde corresponda.
+137. En este mismo punto (6) en la etapa de Operación para el impacto Nº 28 del factor Salud, se presenta el par metro de verificación "Registro de trabajadores" para la medida "Cada trabajador, previo al inicio de actividades, debe contar con un diagnóstico médico", aspecto que no tiene relación. Enmendar en este impacto y donde corresponda.
+138. En la Tabla 11. 1O Matriz del Plan de Aplicación y Seguimiento Ambiental aclarar
+si el costo de seguimiento es en Bolivianos o dólares americanos.
+139. En la Tabla 11.1O Matriz del Plan de Aplicación y Seguimiento Ambiental, para el atributo Factor de Dispersión (PST, PM1O, PM2.5), corregir su medida de prevención y mitigación respectiva.
+140. En la Tabla 11.1O Matriz del Plan de Aplicación y Seguimiento Ambiental, aquellos atributos con Informes de Laboratorio como parámetros de verificación, detallar el tipo de pruebas que se realizarán en dichos informes de laboratorio.
+141. En la Tabla 11.1O Matriz del Plan de Aplicación y Seguimiento Ambiental, para el atributo Efectos fisiológicos añadir como medida de prevención y mitigación el mantenimiento preventivo y correctivo de vehículos, maquinarias y equipos.
+142. En la Tabla 11.1O Matriz del Plan de Aplicación y Seguimiento Ambiental , para el atributo Efectos fisiológicos añadir como medida de prevención y mitigación Controlar que las emisiones de ruido no sobrepasen los límites establecidos en la normativa realizando el monitoreo del ruido.
+143. En la Tabla 11.10 Matriz del Plan de Aplicación y Seguimiento Ambiental, factor salud, atributo seguridad industrial, en las medidas de prevención y mitigación detallar que EPP's se dotará
+
+CAPÍTULO 12: PROGRAMA DE CIERRE Y RESTAURACIÓN
+144. El presente capítulo se deberá replantear haciendo énfasis inicialmente en los procesos de cierre y abandono para posteriormente plantear la restauración. Enmendar.
+145. En el cierre y abandono se deberá hacer mención a la infraestructura y equipamiento con la que cuenta la AOP . Complementar.
+146. En el punto 12.2. (Objetivos) el primer objetivo específico reitera aspectos del objetivo general. Enmendar.
+147. En el punto 12.3. (Medidas de restauración)  entre las actividades consignadas para la restauración se indican:
+Laboratorios de Suelo Cerco Perimetral Plantas Arbustivas Plantas Arbóreas
+Las mencionadas no son actividades. Enmendar
+148. En el punto 12.6. (Cronograma de ejecución) Tabla Nº 12.1., se plantean 5 meses para la implementación de las actividades de Abandono y Restauración , mientras que en la Tabla Nº 3 de la 'D escripción del proyecto" se plantean 6 meses. Aclarar y/o enmendar.
+
+CAPÍTULO 13: INDICACIÓN DE VACÍO DE INFORIVIACIÓN
+149. En el capítulo 13 se señala que " e l presente ESTUDIO DE EVALUACIÓN DE IMPACTO AMB IENTA L-A NALÍTICOESP ECÍF ICO EEIA-AE, evalúa la implementación de una Planta de Biodies e l; por lo que, la información re la cionad a a ins umos,  abas tecimie nto y estudio de mercado ,  se  encuentra  siend o  man eja da  por un  Comit é  Nacional  conformado por instancias estatales " S i bien no se solicita que se adjunte el estudio de mercado en su totalidad , es necesario que a lo largo del EEIA, en especial en la descripción del proyecto y en el cálculo del Costo/Beneficio, se empleen datos numericos sobre la capacidad de producción de la planta, las principales zonas de provisión de materia prima tanto en Bolivia como por importaciones, destino de la producción y la cuantificación de lo que se espera disminuir en la importación de Diesel, considerando que es un proyecto productivo de más de 300 millones de inversión .
+
+ANEXOS
+150. Incluir en los anexos legales, Certificado de Uso de suelo emitido por el Gobierno Municipal de Santa Cruz.
+151. Anexar copia de la escritura pública de compra venta del predio donde se implementará el proyecto. Complementar
+152. Se identifica que el documento presentado no cuenta con Plan de Manejo de Residuos, se deberá diseñar este plan considerando las observaciones emitidas en la presente nota e incluir todos los residuos generados en cada una de las etapas. Asimismo, incluir una tabla resumen que identifique el tipo de residuo, generación estimada,    descripción   /del   lugar    de   almacenamiento    temporal,    descripción    de tratamiento/disposición final por etapa.
+153. Incluir Planos aprobados de la infraestructura a construir, por el Gobierno Municipal de Santa Cruz.
+154. En el mapa área de influencia directa e indirecta ambiental:Modificar de acuerdo a las observaciones realizadas al punto 2.2. Área de Influencia, En la leyenda, cambiar "Biodiesel I" por "Planta de Biodiesel I", mantener el dato de superficie.
+c. En la referencia del mapa cambiar "Altura " por "Altitud", En la Fuente, incluir la fuente y año de la Imagen Satelital empleada, En la fuente de límites municipales, tomar en cuenta que el Ministerio de Autonomías no existe ya, ahora es Viceministerio, Incluir los límites / municipales mencionados y describir en la leyenda, incluir el
+nombre de los municipios que se visualizan, En la fuente, campiar "Ubicación Biodiesel I" por "Polígono Planta Biodiesel I", Describir líneas negras sin referencia o eliminar. 
+155. En el mapa de sensibilidad ambiental :Modificar de acuerdo a las observaciones realizadas al punto 2.6. Sensibilidad Ambiental, En varios de los nombres de los Ríos, cambiar "ROO" por "Río", En la referencia del mapa cambiar "Altura" por "Altitud", En la Fuente, incluir la fuente y año de la Imagen Satelital empleada, En la fuente de límites municipales, tomar en cuenta que el Ministerio de Autonomías no existe ya, ahora es Viceministerio, Incluir los límites municipales mencionados y describir en la leyenda, incluir el nombre de los municipios que se visualizan, En la fuente, cambiar "Ubicación Biodiesel I" por "Polígono Planta Biodiesel I", Incluir la descripción de las líneas rosadas en la leyenda, Cambiar el color del nombre de las poblaciones para que se visualicen, Aclarar la mención de la Re finería Palmasola, siendo que el área de emplazamiento , conforme a las coordenadas de ubicación declaradas, se encuentra aledaña a la Refinería Guillermo Elder Bell. Aclarar y corregir.
+156. En el mapa de áreas protegidas:Realizar los cambios en los aspectos comunes a los mapas anteriores. Adicionalmente en la Fuente, señala "Áreas Protegidas (Biodiversidad)" aclarar si se trata de una dependencia de la Gobernación, MMAyA u otra, verificar si las coordenadas del polígono del área protegida "Curichi La Madre" están actualizadas y citar la fuente, Incluir la descripción general de estos sitios en el cuerpo del documento, donde corresponda, con sus respectivas fuentes.
+157. En el mapa hidrográfico, la leyenda del mapa presenta errores de redacción, corregir.
+158. Dentro del Anexo 9 Diseño técnico , existe información técnica en idioma inglés, conforme a lo establecido en normativa ambiental , toda la documentación presentada para su evaluación debe estar en castellano para su evaluación. Enmendar.
+159. El registro fotográfico debe presentar las coordenadas geográficas de donde se tomaron las fotografías, complementar.
+
+OTROS ASPECTOS
+160. De manera general, se identifica que existe documentación de respaldo cuyo carimbo corresponde a YPFB REFINACIÓ J S.A., se deberá aclarar este aspecto considerando que la empresa solicitante corresponde a YPFB CORPORACIÓN.
+161. Considerar que todas las observaciones antes realizadas deben corregirse de manera trazable en todo el documento, por ejemplo , si se hacen modificaciones en el capítulo 1, esto debe repercutir en todos los capítulos precedentes. Revisar , complementar y corregir todo documento de forma coherente y trazable.
+162. El documento presentado debe contener todos los aspectos solicitados por la AACN en la nota de aprobación del FNCA revisar el mismo y complementar donde corresponda.
+163. Se identifica que la cédula de identidad de la Consultora Viviana Mendieta se encuentra vencida, actualizarla.
+
+Se deberá adjuntar una tabla de respuesta a las observaciones y complementaciones solicitadas misma que indique el lugar del documento donde se realizaron las complementaciones y correcciones. Asimismo, se deberá adjuntar una copia de esta nota con fecha de recepción por parte de la empresa e incluir una copia del Boucher de la empresa Courier.
+
+Previo a la presentación de las respuestas a observaciones, el Representante Legal debe realizar el control de calidad con el fin dT que no exista contradicción en la información en el documento. Asimismo, el equipo de consultores ambientales y el Representante Legal tienen la obligación de subsanar en su totalidad las obJervaciones, a fin de evitar la devolución del documento.
+
+Las observaciones efectuadas deberán ser aclaradas, complementadas y/o enmendadas en el
+cuerpo del documento, la documentación deberá ser presentada de acuerdo a lo establecido en la Disposición Final Primera del D.S. Nº 3549 (2 CD's con versiones editable y PDF, 2 Declaraciones Juradas del EEIA-AI), se otorga un plazo máximo de veinte (20) días hábiles, a partir de la fecha de notificación.
+
+Finalmente se hace conocer al Representante Legal que se queda para nuestro archivo 3 fojas en formato físico (DeclaracioneJ juradas y Memorial LASP) y 1 copias en formato digital (1 CD).
+
+Con este motivo, saludo atentamente.
+
+
+
+
+
+4
+
+
+
+
+
+
+
+
+
+
+
+_
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+....
+
+
+
+
+
+HRE2023-02180HOJA DE RUTA
+1•PROCEDENCIA:YPFB CORPORACIONCITE:PRS GSAC 202/2023REMITENTE:FELIPE CALLISAYA MAMAN!
+1GERENTEFECHA: 14/02/2023 14:39:29DESTINARIO:MARIO ALBERTO SAPIENCIA ARRIET(\ I VICEMINISTRO DE PLANIFICACION Y DESARROLLO ENERGETICO INTERINOREFERENCIA:PRESENTACION DEL EEIA AE Y LASP¡ DEL PROYECTO PLANTA DE BIODIESEL 1ADJUNTOS:3 FOJAS, 1 CDFOJAS: 1
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+SIGUIENTE DESTINATARIO:	1	¡ 1(/t;	Lof/1!COPIAS A:COORDINAR CON:	11 CORRELATIVO INTERNO,	1ACCIONES:
+1
+0	hbi,f·•i , J,,r,,/ 1111J';t,au.5
+e,	,d	JZ,L	1
+A.;QNTROLAMB:  TALU  T EAM
+use . DGGSA. VM t°E
+l ?( ol / -u z.3	M	IDDe	Cl&RGIA5
+-i C"l.1<L•ARCHIVAR
+
+
+
+
+ Sello de Recepcion fecha(_/_/_)ASISTIRDIFUNDIRELABORAR RESPUESTAINFORMARMEPARA SU CONOCIMIENTOPONER EN AGENDAPROCESARSU ATENCIÓN(
+
+
+
+
+
+SIGUIENTE PESnNATARI01COPIAS A:
+CORRELATIVO lN TERNO:COORDINARCON:
+
+
+
+
+ARCHIVAR
+
+
+
+ Sello de Recepcion fecha(_! _I _)ASISTIRDIFUNDIRELABORAR RESPUESTAINFORMARMEPARA SU CONOCIMIENTOPONER EN AGENDAPROCESARSU ATENCIÓN
+SIGUIENTE DESTINATARIO:	'	¡ co   P1As A:
+COORDINAR CON:	1	1 CORRELATIVO INTERNO :	1ACCIONES:ARCHIVAR
+
+
+
+
+ Sello de Recepcion fecha (_I	_I	_)ASISTIRDIFUNDIRELABORAR RESPUESTAINFORMARMEPARA SU CONOCIMIENTOPONER EN AGENDAPROCESARSU ATENCIÓN
+SIGUIENTE DESTINATARI O: 	1¡ c o P1AS A: lCOORDINAR CONl	11CORRELATIVOINTERNO:
+1ACCIONES:ARCHIVAR
+
+
+
+
+ Sello de Recepcion fecha (_I	_I	_)
+
+
+
+.ASISTIRDIFUNDIRELABORAR RESPUESTAINFORMARMEPARA SU CONOCIMIENTOPONER EN AGENDAPROCESARSU ATENCIÓN
+
+
+Original	2023-02180	SISCO -MHE
+
+
+
+
+
+
+La fuerza q':!!..!!!!!!sforma
+
+
+
+
+ESTADO PLURINACIONAL DE
+
+2..l rs-ü
+
+
+,  - i •   ..&.
+" "" Tllm n
+
+
+
+
+
+
+
+
+
+
+
+Señor
+Ing. Msc. Xavier Barriga Sinisterra
+DIRECTOR GENERAL DE GESTIÓN SOCIO AMBIENTAL
+ 	  !. ROI  DE   HIDROI	UROS y	ENERGIAS
+
+La Paz, 08 de febrero de 2023
+PRS-GSAC- 202/2023
+
+
+
+REF.:PRESENTACIÓN DEL ESTUDIO DE EVALUACIÓN DE IMPACTOAMBIENTAL- ANALITICO ESPECÍFICO (E.EIA'. J\E)
+1 Y LASP DEL PROYECTO "PLANTA DE BIODIESELI"
+
+De mi consideración:
+
+Adjunto a la presente se remite a su Dirección una  copia magnética  (en formato editable y PDF) del  Estudio de Evaluación  de Impacto Ambiental -  Analítico Específico (EEIA-AE) y documentos para la obtención de la Licencia para actividades con Sustancias Peligrosas (LASP) del Proyecto en referencia, así como las declaraciones juradas y memorial en físico.
+Se solicita a su Dirección pueda disponer de la revisión del mismo, y una vez aprobado proseguir con el trámite de obtención de la respectiva Licencia Ambiental y LASP del proyecto.
+Sin otro particular, saludo a usted atentamente.
+
+
+
+
+IOrt i
+e.e- .
+Ad :f /l?f1i . ,	\
+. :      t 11, f l   ,f\    l · ,
+'  o .:..1- •   ,:.	•
+_ .,_
+·-
+
+
+6   Av. 16 de Julio esq. Calle Reyes Ortiz y C. Bravo	217 6300	(@ www.yp fb.g ob.bo	0 800109898 Transparencia
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+1 fuen.J Q	sforma..!!!!!'!!EEIA-AE:ESTUDIO DE EVALUACIÓN DE IMPACTO AMBIENTAL-ANALÍTICO
+ESPECIFICOPROYECT :PLANTA DE BIODIESEL ICAPÍTULO 16DECLARACIÓN JURADA
+CAPÍTULO 16:
+1	DECLARACIÓN JURADA
+1
+Los Suscritos: lng. Alvaro Enrique Murguia Miranda, en calidad de responsable técnico
+de la elaboración del Estudio de Evaluación de Impacto Ambiental - Analítico Específico
+{EEIA-AE) de la AOP. PLA?fTA DE BIODIESEL I y el Lic. Felipe Call_isaya Mamani, en calidad de Representante legal de la Empresa YACIMIENTOS PETROLIFEROS FISCALES BOLIVIANOS damos fe dJ la veracidad de la información detallada en el presente documento, y asumimos lá responsabilidad en caso de no ser evidente el tenor de este EEIA-AE.
+Por  otra  parte, asumimo	la responsabilidad sobre el cumplimiento de las medidas propuestas en el EEIA-AE.
+Firmas:
+
+
+
+/
+
+Lic. Féfipe Callisaya Mamani
+C.I.: 4365870 L.P.
+Representante legal - YPFB
+
+Apoyo al desarrollo del documento
+
+
+NOMBREPROFESIÓNC.I.
+RENCAFIRMA
+Nancy Ibeth Arnez OrtizIngeniera Industrial	en madera6384850 se
+133549
+Narda Marca SuarezIngeniera Ambiental
+6720368 LP
+113444
+Viviana Karina Mendieta Cabrera
+1Ingeniero Ambiental
+4859762
+111219
+Isabel Ortiz ArzabeIngeniera	en Ecología y Medio Ambiente
+5957223 LP
+11952
+
+
+
+SE&OR VICEMINISTRO DE MEDIO AMBIENTE, BIODIVERSIDAD, CAMBIOS CLIMÁTICOSJ   Y DE GESTION  Y DESARROLLO  FORESTAL
+Solicita Registro y Licencia para Actividades Con Sustancias Peligrosas - LASP
+Otrosí 1 Acompaña documentación
+Otrosí 2 Domicilio
+YACIMIENTOS	PETROLÍ  EROS	FISCALES	BOLIVIANOS,	empresa	legalmente
+constituida y existente bajo las leyes del Estado Plurinacional de Bolivia, en virtud al Decreto Ley de fecha 21 det   ciembre de 1936, con número de NIT 1020269020, ubicada
+en la ciudad de La Paz, representada legalmente por el señor Felipe Callisaya Mamani, con
+1
+Carnet de Identidad Nº 4365870 La Paz, en  virtud  al Poder  Especial, con  número de
+Testimonio 182/2022 de fecha 02 de marzo de 2022 otorgado ante la Notaría de Fe Publica Nº 30  del  Distrito Judicial dI	La Paz, me presento para exponer y pedir:
+Conforme al numeral 3 del artículo 19º, a los incisos a) y e) del artículo 20º y al artículo
+1
+21	ºdela Ley  Nº  1333 de1  edio Ambiente de  27  de  abril de  1992 y demás disposiciones
+normativas vigentes, solicit  que se proceda a la otorgación de la Licencia para Actividades
+con  Sustancias Peligrosas  (1AS P)  para el proyecto PLANTA  DE BIODIESEL  1,  petición  que efectuó concordante con la	onstitución  Política del Estado y sea con las conformidades de
+la Ley.
+Otrosí 1º: Para los fines que en derecho correspondan, me permito adjuntar todos los antecedentes necesarios fP ª la obtención de dicha Licencia, en cumplimiento con los
+requisitos exigidos en el artículo 15º del Reglamento para Actividades  con  Sustancias Peligrosas  de la  Ley de  Medio Ambiente  y Resolución  Administrativa VMABCCGDF  Nº 007 /13 de 8 de marzo de 2013.
+Otrosí 2°: Señalo domicilio en la ciudad de La Paz, Avenida 16 de Julio, esquina Calle
+Reyes Ortiz y Carlos Bravo Nro 40, Zona Central, Edificio YPFB Corporativo.
+La Paz, febrero 2023
+Lic. Felipe Callisaya Mamani
+C.I. 4365870 LP;
+Representante legal - YPFB
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+DECLARACIÓN JURADA
+
+Los Suscritos: Ing. Alvaro Enrique  Murguia  Miranda,  en  calidad  de  Responsable Técnico de la  elaboración / del   documento  para la solicitud de  Registro y obtención  de la  Licencia para Activida · es  con  Sustancias Peligrosas  (LASP)  del  Proyecto PLANTA DE BIODIESEL 1 y el Lic. Felipe Callisaya Mamani, en  calidad de Representante  Legal de la empresa Yacimien os Petrolíferos Fiscales Bolivianos (YPFB) damos fe de la veracidad de la informa ión detallada en el presente documento, y asumimos la responsabilidad en casof e no ser evidente el tenor de esta LASP.
+
+Por otra parte, asumimos la responsabilidad sobre el cumplimiento de las medidas propuestas en la LASP.
+
+Firmas:
+
+
+
+
+
+
+
+
+Lic. Felipe Callisaya Mamani
+      C.I. 4365870 LP Representante  Leg1  al -  YPFB
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Nota. Si se requiere mayor espacio en alguno de los puntos anexar hoja de acuerdo a formato. El presente documento no tiene validez sin nombres, apellidos y firmas.

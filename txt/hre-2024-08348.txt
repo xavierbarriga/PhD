@@ -1,0 +1,149 @@
+La Paz, 08 de julio de 2024
+MHE-VMPDE-DGGSA-UPCSS/2024-1232
+
+
+Señor
+Mario Catari Choquehuanca
+Representante Legal 
+YPFB CHACO S.A.
+Ed. Centro Empresarial Equipetrol Av. San Martín N°1700 Piso 6
+Zona Equipetrol Norte
+Telf.: (591 - 3) 345 3700
+Santa Cruz de la Sierra. -
+
+
+Ref.: OBSERVACIONES EEIA-AI Y LASP AOP: “INSTALACIÓN DE LÍNEAS Y FACILIDADES DE PRODUCCIÓN CAMPOS CHURUMAS Y ASTILLERO, TRAMO I”, MUNICIPIO PADCAYA, PROVINCIA ANICETO ARCE, DEPARTAMENTO TARIJA.
+
+De mi consideración,
+
+Mediante la presente, en atención a su nota con cite CH-2405-1856S-GSSARC N°342/2024, recepcionada en este Ministerio en fecha 18 de junio de 2024, en la que se adjunta el documento del proyecto de referencia, mismo que luego de ser revisado y evaluado, según lo estipulado en el D.S. N° 3549, envío las siguientes observaciones para su atención, aclaración, complementación y/o enmienda. 
+
+Resumen ejecutivo
+1. Considerar que el resumen ejecutivo debe contener una extensión máxima de 5 páginas con los siguientes acápites:
+a. Antecedentes
+b. Justificación social, ambiental y técnico
+c. Objetivos general y específicos de la AOP
+d. Alcance de la AOP
+e. Ubicación política y geográfica de la AOP
+f. Monto de inversión desglosado
+g. Vida Útil
+h. Tabla resumen de las actividades de la AOP por etapa
+i. Tabla resumen del PPM-PASA (considerando factores, impactos, medidas de prevención y parámetros de verificación). 
+
+Descripción del proyecto
+2. En el punto 1.1 Antecedentes, en el último párrafo completar el acrónimo (EEIA-AI) correspondiente a la categoría I, por otro lado, se debe incorporar la fecha de recepción de la nota de aprobación del FNCA por parte de la empresa.
+3. En el punto 1.2.1 Objetivo General, complementar descripción con información respecto a la instalación de las líneas, para el posterior transporte de la producción.
+4. En el punto 1.2.2. Objetivos específicos, para el primer punto, especificar desde qué pozos se hará la instalación de las líneas, incorporar siglas de los mismos, así como el nombre de la batería de producción como objetivo final.
+5. En el mismo punto 1.2.2, para el tercer punto, ampliar la descripción del objetivo, incorporar información referente a las líneas previstas a instalar desde cada pozo.
+6. En el mismo punto 1.2.2, Batería de producción, el objetivo específico respecto a este componente no es claro, corregir.
+7. En el mismo punto, incorporar como objetivo específico, el estricto cumplimiento de las medidas planteadas en el PPM-PASA, así como también las medidas planteadas producto del proceso de consulta y participación.
+8. En el punto 1.4., Ubicación del proyecto, se debe incorporar una imagen satelital, puntualizando la ubicación de los componentes, inicio y fin de las líneas de recolección, batería y otros. Por otro lado, se deben puntualizar los diferentes predios, tierras fiscales, áreas protegidas afectadas por la instalación de las líneas.
+9. En el punto 1.5.3.1. Movilización desmovilización de equipos y personal, ampliar información específicamente, respecto al tipo de transporte pesado a utilizarse para esta actividad. 
+10. En el punto 1.5.3.2 Instalación y operación de campamentos, si bien las alternativas de instalación van referidas a áreas ya intervenidas, incorporar una descripción de la actividad de habilitación y/o adecuaciones previstas a realizar a estas áreas y el requerimiento de maquinaria. 
+11. En la tabla 1.7. Alcance de los trabajos de instalación de líneas, en el Ítem 3.1 Doblado, Alineado y soldadura, se debe aclarar si los trabajos de soldadura, así como de inspección, serán realizados por personal certificado de la misma empresa, o se contratará una empresa externa para llevar a cabo esta actividad.
+12. En el mismo punto, Ítem 4.1. Bajado y tapado de tubería, aclarar si para esta actividad se requiere maquinaria, o si se realizará manualmente, en caso de que se requiera maquinaria, describir el tipo y cantidad de la misma.
+13. En el mismo punto, Ítem 4.1, Bajado y tapado de tubería, incorporar la actividad de señalización correspondiente una vez concluida la instalación de las líneas.
+14. En el Ítem 5.1 Pruebas hidrostáticas, mencionar la cantidad estimada de agua a requerirse para el desarrollo de esta prueba, tomando en cuenta que la prueba se realizará a las dos líneas previstas a instalar, así como el lugar de requerimiento de este factor.
+15. Posterior a la tabla 1.7. Alcance de los trabajos de instalación de líneas, se presenta un párrafo el cual describe “Es importante mencionar que YPFB Chaco está gestionando la licencia ambiental para la instalación de las líneas troncales desde la batería CHU hasta la Planta San Alberto…”, aclarar la descripción, ya que la misma hace mención a la instalación de líneas desde la batería CHU, tomando en cuenta que uno de los objetivos específicos del presente proyecto es la instalación de 2 líneas desde la batería  CHU hasta frontera. Complementar.
+16. Se debe incorporar la ubicación y descripción de los cruces especiales identificados por la empresa respecto a las líneas de recolección a ser instaladas. Asimismo, indicar los tramos que serán aéreos y subterráneos, así como las coordenadas de ubicación de los mismos.
+17. En el punto 1.5.3.4.1., tabla 1.8, se manejan los conceptos de “desbroce” y “desmonte” indistintamente, revisar lo mencionado y corregir o aclarar donde corresponda.
+18. En el punto 1.5.3.4.2 Montaje mecánico de la batería, incorporar, donde corresponda, la actividad de transporte de los equipos, materiales y componentes, que formarán parte de la batería, así como la descripción de las unidades de transporte requeridas para el traslado.
+19. En el punto 1.5.4.2. Operación de líneas y facilidades de producción, las actividades a desarrollar a lo largo de esta etapa deben ser descritas de manera específica y puntual, no así de forma general, puesto que son actividades a licenciarse. Corregir.
+20. En el mismo punto 1.5.4.2.2 Operación de la batería de producción, la información presentada respecto a este punto es muy general. Se deberá incorporar información técnica acerca del funcionamiento de la misma y su funcionamiento.
+21. En el punto 1.5.5. Etapa de mantenimiento, si bien se hace mención a los tipos de mantenimiento a llevar a cabo, estos deben ser descritos de manera breve incorporando información técnica, así como material requerido para el desarrollo de la actividad.
+22. Tomando en cuenta la observación anterior, para el punto 1.5.5.2.1, realizar una breve descripción del desarrollo de las actividades referente a los trabajos a llevar a cabo mencionados en los incisos a) y b).
+23. Considerando que el proyecto se sobrepone a la Reserva Nacional de flora y fauna de Tariquía, se deberá complementar el capítulo con información de la sobreposición, en especial con las superficies que serán afectadas que correspondan a la Reserva.
+
+Diagnóstico Ambiental y Social del Estado inicial existente del área del proyecto
+24. Dentro del punto 2.2.2 Área de influencia Indirecta, se deberá indicar de manera puntual el radio definido como área de influencia indirecta considerando el análisis de dispersión de partículas suspendidas y de ruido.
+25. En el mismo punto, se debe complementar un cuadro que evidencie las coordenadas de los sitios de muestreo que fueron georreferenciados. Este cuadro debe estar plasmado en un mapa. Complementar.
+26. Si bien se adjuntan las planillas de relevamiento de campo de los aspectos bióticos, las mismas no cuentan con firma de un responsable técnico especializado, por ejemplo: botánico, biólogo, entre otros. Asimismo, se deberá incluir informes de caracterización biótica realizada y respaldados por personal especializado.
+27. Dentro del punto 2.3.6.6. Áreas protegidas, indica: “Fuente especificada no validada”, aclarar y enmendar este aspecto, considerando que la información secundaria consultada debe corresponder a fuentes oficiales y validadas.
+28. Se deberá incluir información referente al nivel freático en la zona de estudio, si bien se menciona que no se cuenta con este dato en el capítulo de vacíos de información, dado que el proyecto se encuentra dentro de un área protegida, esta información debe ser incluida.
+29. La información de fuentes secundarias de este capítulo no debe tener una antigüedad mayor a 10 años, en cumplimiento a la Resolución administrativa VMABCCGDF N°0028/2018, actualizar donde corresponda. 
+
+Identificación de Impactos
+30. En el punto 3.4.1, Tabla 3.6 Identificación de Impactos Ambientales – Actividades de la Etapa de Ejecución, para el código AG-02-06, en la columna de límites permisible complementar con el artículo 116 del RASH.
+31. En el mismo punto tabla 3.6 Identificación de Impactos Ambientales – Actividades de la Etapa de Ejecución, para el código SU-02-03, en la columna de límites permisible complementar con el artículo 31 del RASH. 
+32. Para el impacto con código SE-07-33 se identifica como norma permisible al RGGA, aspecto que no corresponde. Enmendar.
+
+Propuesta de medidas de mitigación de los impactos negativos
+33. En el punto 7.3.1.1., para el impacto 2 Partículas suspendidas, la medida de mitigación “Para evitar la generación de polvo durante el tránsito vehicular, se efectuará el rociado con agua los caminos utilizados para el proyecto, principalmente las áreas que se encuentren asentamientos humanos” debe estar contemplado en el PPM PASA.
+34. En el punto 7.3.1.2, "Instalación y operación de campamentos," para el impacto 3, "Cambio en la calidad del suelo (Salinidad, Alcalinidad, TPH, entre otros)" se debe complementar las medidas de mitigación conforme a lo establecido en el artículo 31 del Reglamento Ambiental de Seguridad e Higiene (RASH). Complementar donde corresponda. 
+35. En el mismo punto, para el impacto 5 "Coliformes fecales", se debe complementar la medida de mitigación indicando que el sistema de tratamiento de aguas grises y negras (PDA) debe estar a una distancia mínima de 100 metros de un cuerpo de agua superficial.
+36. En el mismo punto, para el impacto 6, “Variación de Caudal”, se debe complementar las medidas de mitigación conforme a lo establecido en el artículo 116 del Reglamento Ambiental de Seguridad e Higiene (RASH).
+37. En el punto 7.3.3.2.2, Mantenimiento no rutinario de líneas y facilidades, para el impacto 17 Coliforme fecales, complementar que los baños químicos portátiles se implementaran con una distancia mínima de 100 m, de cualquier cuerpo de agua superficial.
+38. En el punto 7.3.3.2.2, "Mantenimiento no rutinario de líneas y facilidades," para el impacto 17 "Coliformes fecales", complementar que los baños químicos portátiles se implementarán con una distancia mínima de 100 metros de cualquier cuerpo de agua superficial. 
+39. De manera general, se deberá revisar y enmendar este capítulo respecto a las medidas planteadas para la mitigación y prevención de impactos, se aclara que las mismas deben estar contempladas dentro del PPM PASA, con la finalidad de contar con trazabilidad y correlación en todo el documento.
+
+PROGRAMA DE PREVENCIÓN Y MITIGACIÓN Y ESTIMACIÓN DE COSTOS DE LAS MEDIDAS
+40. Corregir el presente capítulo de acuerdo a las observaciones realizadas en los capítulos anteriores. 
+41. En el punto 8.4.2 Etapa 2 - Operación, Tabla 8.2, bajo el código SU-04-03, la medida de mitigación declara “Realizar mantenimiento, inspecciones y controles periódicos de las condiciones de las instalaciones del pozo, para detectar goteos de hidrocarburos en las diferentes instalaciones del pozo”. Sin embargo, la columna de fecha de revisión o inspección, manifiesta de manera anual, lo cual no tiene relación con la medida de mitigación declarada. Corregir considerando que debe haber coherencia entre la medida de mitigación y la frecuencia de las inspecciones.
+42. Se identifica que la asignación de prioridades y plazos de implementación no se encuentran relacionados, asimismo, se aclara que esta asignación debe estar relacionada con la evaluación de impactos desarrollada. Enmendar donde corresponda.
+43. Para la etapa de operación, líneas de recolección, factores suelo y agua, se deberá incluir medidas de prevención específicas para los cruces especiales de las líneas de recolección. Complementar.
+44. En el punto 8.5 Costos de Implementación de las Medidas de Prevención y Mitigación, se requiere incluir el monto en literal del costo de implementación del Plan de Prevención y Mitigación.
+
+Plan de Aplicación y seguimiento Ambiental 
+45. Corregir el presente capítulo de acuerdo a las observaciones realizadas en los capítulos anteriores. 
+46. En la Tabla 11.1 para el código AI-01-02, en la columna de Límite Permisible, complementar considerando que el límite de extracción del cuerpo de agua no debe sobrepasar al 10% en volumen.
+47. Para las medidas que corresponden a manejo defensivo, el parámetro de verificación debe incluir certificados/carnets de los conductores acreditados en empresas especializadas, además de los certificados de los cursos de capacitación. Complementar.
+48. Para la medida planteada “Habilitar una fosa para la disposición final de residuos orgánicos”, la cual debe estar identificada, enmallada para evitar el ingreso de animales y bajo techo, se debe realizar el tratamiento con tierra y cal para control de olores. Complementar el parámetro de verificación con un informe del tratamiento que se realizará.
+49. En el mismo punto en la columna de responsable, incluir especialista en medio ambiente y seguridad y salud en el trabajo de acuerdo a lo que corresponda.
+50. Los costos de seguimiento incluidos deben ser más puntuales, evitar incluir unidades como Bs/día, dado que no se permite evaluar el costo total derivado de la aplicación del PASA. Enmendar.
+
+Análisis de Riesgos y Plan de Contingencias
+51. Para el plan de contingencias se debe incorporar un organigrama de ejecución del plan a ejecutar respecto al riesgo identificado de manera específica.
+52. Se debe incorporar una lista de números telefónicos de referencia respecto a los centros de salud cercanos a la AOP.
+53. Incorporar un cronograma de ejecución de simulacros respecto a las actividades previstas a realizar, el mismo debe contemplar la frecuencia de aplicación.
+54. En la tabla 5.3 identificación de riesgos por actividad, se debe incluir para el riesgo de "Descontrol de pozo" la etapa de operación.
+55. En la misma tabla se deberá considerar el riesgo de Conflictos sociales en la etapa de cierre y abandono
+56. En el punto 5.3.9 Pérdida de gas, se menciona como "Medida de prevención y mitigación" a "aplicación de Normas de seguridad ", incluir en anexos el documento de referencia y detallar medidas específicas para este riesgo.
+57. En el punto 5.3.15 riego N°15 Pérdida de material radiactivo, se menciona como Medida de prevención y mitigación a la aplicación del plan de contingencia para este tipo de riesgos, incluir el mismo en anexos
+58. En el mismo punto se menciona que "El personal responsable deberá usar la indumentaria de seguridad adecuada para el trabajo con radioactividad". Especificar el tipo de indumentaria considerando la normativa vigente.
+
+Análisis de los Impactos Socioeconómicos
+59. Se identifica que en la tabla 9. Identificación de impactos ambientales, no se realiza el análisis de la actividad Abandono de pozos. Complementar.
+
+Consulta Pública
+60. Se identifica que las actas de la Consulta Pública presentan espacios incompletos, se deberá complementar la información.
+
+Vacíos de información
+61. Si bien se menciona que no se cuenta con información de estudios de erosión, se identifica que se adjunta un mapa de erosión en anexos. Enmendar este aspecto e incluir la fuente de información secundaria utilizada para la elaboración del mapa mencionado.
+
+LASP
+62. Adjuntar CV del personal técnico (todos) responsable de las actividades operativas con sustancias peligrosas.
+63. Para el adjunto N° 3 Seguro, Aclarar y/o justificar, la presentación de una póliza la cual en el folio N° 1357 y 1358, Presenta un punto en el cual excluye la cobertura de la póliza, la misma describe en uno de sus puntos “Operación de gasoductos/oleoductos, aplica exclusivamente para actividades de distribución y transporte de combustibles”, tomando en cuenta que el alcance del presente proyecto es la instalación y operación de líneas de recolección, por los cuales se transportará gas y/o petróleo. 
+
+Anexos
+64. Se identifica que la certificación del INRA considera el campo Churumas y Astilleros, al respecto, se deberá actualizar el mismo, considerando el área específica del proyecto. 
+65. El mapa de predios, comunidades y AP no incluye la referencia de la información plasmada en la misma.
+66. Dentro del plan de rescate, se deberá incluir las especies identificadas (flora y fauna) dentro del trabajo de campo realizado. Complementar.
+
+Otros aspectos relevantes
+67. Todos los cuadros, tablas, gráficas y otros deberán estar numerados y presentar la fuente de información respectiva.
+
+Las respuestas a observaciones deben ser presentadas en una tabla (formato digital editable) indicando de manera puntual cómo y dónde se realizaron las correcciones. Adjuntar al documento una copia simple de la presente nota y voucher de Courrier con la fecha y sello de recepción. 
+
+Asimismo, considerar que el equipo de consultores ambientales y el Representante Legal tienen la obligación de responder todas las observaciones a fin de evitar la devolución del documento presentado.
+
+Las observaciones efectuadas deberán ser aclaradas, complementadas y/o enmendadas en el cuerpo del documento, la documentación deberá ser presentada de acuerdo a lo establecido en la Disposición Final Primera del D.S. N° 3549 (2 CD’s con versiones editable y PDF, 2 DDJJ de EEIA-AI y 2 DDJJ de LASP), se otorga un plazo máximo de veinte (20) días hábiles, a partir de la fecha de notificación de acuerdo a lo establecido en el D.S. N° 3549. 
+
+Finalmente, se informa a Usted que se quedan 6 fojas, más 2 ejemplares del documento (2 CDs) para nuestro Archivo.
+
+Con este motivo, saludo atentamente.
+
+
+
+
+
+XBS/ALV/gzl/lvb/scl/jem/jrt/lmct
+HRE/2024-08348
+AOP-1907
+
+
+
+Página 1 de 2
+
+
+
+

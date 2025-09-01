@@ -1,0 +1,148 @@
+La Paz, 25 de junio de 2024
+MHE-VMPDE-DGGSA-UPCSS/2024-1160
+
+
+Señora:
+Isabel Ortiz Arzabe 
+Representante Legal 
+YPFB CORPORACIÓN
+Av. 16 de Julio, Edificio YPFB Corporativo N° 40
+Zona: Central, Esq. Calle Reyes Ortiz y Carlos Bravo
+Telf.: (591 - 2) 217-6300
+Presente. -
+
+
+Ref.: OBSERVACIONES EEIA-AI Y LASP AOP: “PERFORACIÓN EXPLORATORIA POZO INGRE X-3D”.
+
+
+De mi consideración,
+
+Mediante la presente, en atención a su nota con cite DMAC-ULA-351/2024, recepcionada en este Ministerio en fecha 10 de junio de 2024, en la que se adjunta el documento del proyecto de referencia, mismo que luego de ser revisado y evaluado, según lo estipulado en el D.S. N° 3549, envío las siguientes observaciones para su atención, aclaración, complementación y/o enmienda. 
+
+Resumen ejecutivo
+1. En el punto 14.1 Antecedentes, se deberá complementar y aclarar con información sobre la/las TCO o Comunidades campesinas con las cuales se realizó el proceso de Consulta y Participación.
+2. En el mismo punto 14.1, se deberá complementar y aclarar con información sobre la normativa ambiental vigente y normativa específica de la AOP de referencia.
+3. En el punto 14.2 Objetivos, en el acápite objetivos ambientales, se describe algo limitado, se deberá enmendar, complementar y aclarar con información tomando en cuenta la normativa vigente y normativa específica de la AOP de referencia.
+4. En el punto 14.3 Ubicación del proyecto y localización del pozo, se deberá retirar el tercer párrafo, el mismo es repetitivo sobre la descripción de ubicación política del proyecto.
+5. En el punto 14.4 Coordenadas propuestas del pozo Ingre X-3D, si bien se describe la ubicación del pozo en coordenadas UTM WGS-84, se deberá complementar y aclarar con información sobre los otros componentes de la AOP en coordenadas UTM WGS-84.
+6. El punto 14.5 Justificación técnica, se deberá describir antes del punto 14.2 Objetivos, para una mejor compresión de la AOP.
+7. En el mismo punto 14.5, se deberá complementar y aclarar con información sobre la justificación ambiental, social y legal.
+8. En un punto específico se deberá complementar con información sobre la vida útil de la AOP. 
+9. El resumen ejecutivo deberá ser complementado y enmendado considerando las observaciones emitidas en la presente nota, de tal manera que exista correlación y trazabilidad en todo el documento.
+Descripción del proyecto
+10. Todas las observaciones del resumen ejecutivo, deberán ser atendidas en el desarrollo de la descripción de la AOP, asimismo, se deberá indicar qué puntos fueron modificados y complementados.
+11. En el punto 1.1 Introducción, se menciona …se han identificado dos posibles alternativas para la ubicación de la planchada…, se deberá retirar el séptimo párrafo o enmendar ya que el proyecto de referencia se encuentra en diseño final.
+12. En el punto 1.3 Objetivos específicos, Se debe incluir como objetivo específico, la perforación del pozo, nombre completo, profundidad, formación objetivo, complementar.
+13. En el mismo punto incluir, cumplimiento estricto de las medidas de prevención y mitigación planteadas en el documento, así como las propuestas identificadas resultado del proceso de consulta y participación.
+14. En el mismo punto incluir como objetivo, la construcción de camino nuevo, haciendo referencia a la longitud que tendrá este.
+15. En el mismo punto incluir como objetivo específico, la adecuación de los caminos existentes, haciendo referencia a las longitudes correspondientes.
+16. En el punto 1.5 Coordenadas propuestas del pozo INGRE X-3D, se deberá uniformizar la puntuación utilizada para miles (punto) y decimales (coma). Revisar y enmendar en este punto y en todo el documento.
+17. En el punto 1.7 Acceso al área del proyecto, indica: “Planchada auxiliar sup. 055 Ha” se deberá aclarar cuál es la superficie efectiva de la planchada auxiliar mencionada.
+18. En el punto 1.7 Acceso al área del proyecto, en el párrafo referente al mantenimiento del camino comunal existente, declara que únicamente se realizarán trabajos en puntos críticos y en caso de ser necesario, incorporar un párrafo en el cual justifique por qué solo se realizarán los trabajos de mantenimiento en puntos específicos, siendo que se declara una longitud de mantenimiento de camino de 11,85 km, incorporar justificación.
+19. En el mismo punto, referente al mantenimiento del camino, se declara que se realizarán obras de drenaje y mantenimiento en los puntos críticos. Sin embargo, en renglones posteriores se menciona un ancho reducido para la transitabilidad del equipo de perforación. Por lo tanto, se considera necesario ampliar el ancho del camino, especialmente en las zonas donde se presenten curvas o desniveles de talud. Estas contradicciones deben corregirse.
+20. En el punto 1.8 Planchada de perforación, si bien se declara que la planchada de perforación tendrá una superficie de 1.96 ha. Posteriormente se menciona que la misma ascenderá a una superficie de 6,26, presentar justificativos técnicos que respalden el incremento de las dimensiones de la planchada.
+21. En el punto 1.8 Plancha de perforación, en el acápite Facilidades adicionales a la planchada: Área para entierro de recortes de perforación en buzones, se menciona …la construcción de 6 buzones para la disposición de material producto de las actividades de excavación…, en la Tabla 1.1. Coordenadas UTM del proyecto se evidencia 5 buzones, no se tiene relación con lo mencionado, se deberá enmendar, complementar y aclarar con información sobre los buzones.
+22. En el punto 1.9.1.2 Habilitación y construcción de Caminos de Acceso, se deberá complementar y aclarar con información sobre los ítems y actividades para la construcción del camino de acceso nuevo. Asimismo, se deberá aclarar si como parte de la construcción de camino nuevo, se realizará desmonte de bosque, si este fuera el caso, se deberá detallar el área total que será desmontado y se deberá incluir este aspecto dentro de la identificación de impactos, PPM, PASA y donde corresponda. Complementar.
+23. En el punto 1.9.1.4 Construcción de la planchada de perforación, la misma hace referencia a la habilitación de diferentes áreas, se deberá incorporar una breve descripción de manera diferenciada de las actividades a desarrollarse durante las actividades de habilitación de las áreas mencionadas, incorporando la maquinaria a utilizar, complementar.
+24. Por otro lado, se deberá incorporar información específica referente a las actividades a desarrollarse para la construcción de la planchada, diferenciándose de las actividades de habilitación de las áreas mencionadas, corregir.
+25. En el punto 1.9.1.5 Suministro de agua, indica: “En la fase de perforación, se utilizará agua para pozo, proveniente del punto 2 – Río Parapetí”. Se deberá aclarar este aspecto siendo que el río Parapetí se considera una fuente de agua superficial y el agua de pozo proviene de una fuente subterránea. Enmendar.
+26. En el punto 1.9.1.6 Movilización de personal, equipos y materiales para perforación, se menciona en el tercer párrafo a la perforación de los pozos, asimismo, se menciona …A continuación, se muestra en la tabla una breve descripción de la movilización…, se deberá enmendar y aclarar sobre la perforación del único pozo ingre X-3D y no se identifica ninguna tabla.que se menciona en el párrafo.
+27. En el punto 1.9.1.7 "Montaje de equipo de perforación (Traslado y Montaje de Equipo)", se debe mejorar la resolución de la Figura 1.2 "Lay Out Equipos de perforación", ya que la baja calidad dificulta su evaluación.
+28. En el punto 1.9.1.8. Programa de lodos, en tabla 1.8, incorporar la cantidad estimada en unidad de barriles, estimada a utilizar en las diferentes fases para los diferentes tipos de lodo “base agua base aceite”.
+29. En el mismo punto 1.9.1.8, incorporar una tabla referida a programa de baleos estimados a realizar a las diferentes formaciones objetivos, complementar.
+30. Dentro del mismo punto 1.9.1.8. referente a las pruebas de producción y terminación, realizar una descripción de forma diferenciada de estos dos tipos de pruebas, siguiendo una secuencia operativa para su ejecución, complementando.
+31. Por otro lado, en el mismo punto se debe incorporar un cronograma de secuencias operativas referente a la terminación del pozo en caso de ser positivo, asimismo, en el documento se menciona una secuencia operativa, estas deberán ser plasmadas en una tabla incorporando datos técnicos, así mismo se describe la preparación de fluidos de terminación, plasmar todos estos datos en tabla. Corregir.
+32. En el punto 1.12, "Inversión del Proyecto", se debe incluir el tipo de cambio que se consideró para calcular el costo en dólares americanos.
+
+Diagnóstico Ambiental y Social del Estado inicial existente del área del proyecto
+33. En el punto 2.2 "Área de Influencia", apartado "Área de Influencia Directa", en la tabla 2.1, se deben incorporar todas las coordenadas de las áreas a ser intervenidas, considerando que estas son áreas de influencia directa. Complementar.
+34. En el punto 2.4.10.4.2 Resultados de laboratorio, el análisis de clase de agua deberá ser complementado con información del cuerpo de agua superficial (río Parapetí) respecto al uso actual del mismo.
+35. En la Tabla 3.6.1, de la línea base social, incluir el nombre y número de teléfono del Capitán Grande de la Capitanía Zona Huacareta.
+
+Identificación de Impactos
+36. En el punto 4. identificación de impactos, complementar el cuadro de identificación de las actividades de la AOP y su descripción en relación a su entorno conforme al Punto 3.1 Cuadro 1. de la Resolución Administrativa VMABCCGDF N°0028/2028. Complementar.
+37. En la tabla 4.6 “Identificación de impactos ambientales en el marco del DS 3549 Anexo C-1 punto 4”, para el factor agua, atributo variación de caudal, complementar en la columna de norma permisible, Artículo 116° del Reglamento Ambiental Para Sector el Sector Hidrocarburífero (RASH).
+38. En este mismo punto tabla 4.6 “Identificación de impactos ambientales en el marco del DS 3549 Anexo C-1 punto 4”, dentro de los atributos que corresponda a residuos sólidos no peligrosos, peligrosos y especiales, hacer referencia en la columna de normativas permisibles la Resolución Ministerial N° 432 del Ministerio de Medio Ambiente y Agua. Complementar.
+39. En este mismo punto tabla 4.6, para el factor agua, atributo efecto fisiológico se deberá complementar en la columna normas permisibles con las Normas Técnicas de Seguridad “NTS-002/17-RUIDO”. 
+40. En el mismo punto 4.6, Para la actividad "Habilitación y Construcción de Caminos de Acceso", no se ha considerado ninguna normativa referente al uso de explosivos, a pesar de que está contemplado la utilización de este recurso en caso de encontrar terreno rocoso. Es necesario complementar esta sección incluyendo las normativas pertinentes sobre el uso de explosivos.
+41. En el punto 4.2.2 Definición de atributos, en la Tabla 4.2 Atributos ambientales agrupados por factores ambientales, indica como atributo: mugátenos, aspecto que no corresponde conforme a la lista de atributos por factor establecido dentro de la Resolución Administrativa VMABCCGDF N°028/2018. Revisar y enmendar.
+42. En el mismo punto 4.2.2 se deberá corregir la tabla 4.2, incluyendo solamente aquellos atributos de los impactos ambientales correspondientes a la AOP, la numeración deberá ser correlativa y se deberá retirar el término “otros”, dado que no corresponde. Enmendar en este punto y en los capítulos donde corresponda, de tal manera que exista correlación y trazabilidad en todo el documento.
+
+Predicción de impactos ambientales
+43. Dentro del punto 7.3 Resumen de la evaluación cuantitativa y cualitativa, no se contempla la evaluación correspondiente al factor ecología. Complementar.
+44. En el punto 8, Es necesario insertar parámetros cuantificables para la estimación del impacto de acuerdo al factor que corresponda en las distintas actividades a realizarse en la AOP. Complementar.
+45. En el punto 8.3.3.7 Control, manejo y almacenamiento de sustancias peligrosas, desarrollar en este punto referente al manejo de explosivos.
+46. En el punto 8.3.3.9 Seguridad Vehicular, se debe complementar con información sobre el control de velocidad mediante rastreo satelital y la elaboración de informes mensuales que permitan hacer seguimiento a los conductores.
+Plan de Aplicación y seguimiento Ambiental 
+47. Corregir el presente capítulo de acuerdo a las observaciones realizadas en los capítulos identificación de impacto.
+48.  En el punto 12 Plan de Aplicación y Seguimiento Ambiental, la información de la columna de límites permisibles, únicamente debe ser contemplada para aquellas medidas que cuenten con monitoreos como, por ejemplo; monitoreo de ruido, de agua, aire, suelo, etc. Verificar cada código y corregir donde corresponda.   
+49. Para el código AG-03-15, en la columna de “Límites Permisibles”, la Ley N° 755 de Gestión Integral de Residuos no guarda relación con el atributo “Cambio de la calidad hídrica”. Aspecto que debe ser corregido.
+50. Se deberá aclarar por qué en la Tabla 9.6 del Programa de Prevención y Mitigación, no guarda relación con la Tabla 12.12 del Plan de Aplicación y Seguimiento Ambiental, en lo que respecta a las fechas de inspección.
+51. La información planteada en la tabla del PASA debe tener correlación con cada una de las columnas y con la tabla de identificación de impactos y PPM. Revisar minuciosamente cada código y corregir donde corresponda. 
+52. Para el código SU-13-21, relativo a la disposición final de los recortes de perforación y agua de producción, se debe complementar la columna de "Límites Permisibles" incluyendo el D.S. 2400.
+
+Análisis de Riesgos y Plan de Contingencias
+53. Dentro de los planes de contingencia se debe incorporar cronograma de capacitaciones y simulacros, frecuencia de aplicación abarcando capacitaciones en el área técnica, ambiental, seguridad, incorporar cronograma.
+Impactos Socioeconómicos
+54. En este capítulo, así como los capítulos 5, 7, 8 y 9, se deberá identificar los impactos y medidas que han sido declaradas en el Convenio de Validación de Acuerdos del proceso de Consulta y Participación. Complementar.
+
+Análisis Costo beneficio
+55. Se identifica que la conclusión del capítulo, la cual hace referencia al indicador Costo/ Beneficio, fue interpretado de manera invertida. Corregir lo mencionado.
+
+Programa de Cierre y Abandono
+56. En el punto 13.9. Cronograma de ejecución se menciona que la verificación final del seguimiento a la revegetación se la realizará a los dos meses de concluida las actividades, sin embargo, este periodo deberá ser reconsiderado siendo que no se podrá verificar la efectividad de la reforestación. Considerar al menos 1 año posterior a la revegetación con controles periódicos correspondientes, corregir.
+
+Consulta Pública
+57. Adjuntar el listado de todos los participantes (actores principales y organizaciones o instituciones invitadas) que participaron de la Consulta Pública. Así como las copias de las Convocatorias y/o notificaciones a las autoridades y/o representantes locales de las organizaciones, considerando su estructura orgánica de acuerdo a lo que establece la R.A. Nº 057/2020 del MMAyA.
+58. Asimismo, adjuntar el documento de divulgación utilizado durante la Consulta Pública.
+59. Complementar el documento presentado con lo definido en el Anexo E del Decreto Supremo N°3549.
+
+LASP
+60. Adjuntar Plan de Contingencia enfocado al manejo de sustancias peligrosas, conforme a lo establecido dentro de la resolución administrativa N°007/2013
+
+Anexos
+61. Se deberá incluir el informe de trabajo de campo realizado por la empresa como parte del relevamiento de fuente primaria de aspectos bióticos y abióticos.
+62. Se deberá incluir el plan de desmonte a ser implementado por la empresa, donde se especifique las áreas de desmonte y las especies que fueron identificadas dentro del trabajo de campo.
+63. Adjuntar el shapefile de todos los componentes de la AOP, Pozo Ingre X-3D, Planchada de Perforación, Área de Movimiento de Suelos de la Planchada, Campamento de Obras Civiles y de Perforación, Polvorín, Planchada Auxiliar, Toma de Agua Punto 1 y 2, Buzón 1,2,3,4,5, Camino a Construir y Tramo del Camino existente a mejorar. Debe estar en el formato .kmz o .kml, en los respectivos archivos deben reflejar el alcance de la AOP de acuerdo a lo aprobado en el FNCA. 
+64. Se deberá verificar que la Declaración Jurada y memorial del LASP cumplan con lo establecido en la normativa vigente, como por ejemplo que se presenten en 2 copias físicas originales con sus respectivas firmas.
+65. Se deberá incluir una copia digital de las declaraciones juradas dentro del CD del documento.
+
+Otros aspectos relevantes
+66. Se identifica que en varias partes del documento el nombre de la AOP se encuentra incompleto, como por ejemplo, en el título de la tabla 3.63. Corregir. 
+67. Todos los cuadros, tablas, gráficas y otros deberán estar numerados y presentar la fuente de información respectiva.
+
+Las respuestas a observaciones deben ser presentadas en una tabla (formato digital editable) indicando de manera puntual cómo y dónde se realizaron las correcciones. 
+
+Asimismo, adjuntar al documento una copia simple de la presente nota y voucher de Courrier con la fecha y sello de recepción. 
+
+Asimismo, considerar que el equipo de consultores ambientales y el Representante Legal tienen la obligación de responder todas las observaciones a fin de evitar la devolución del documento presentado.
+
+Las observaciones efectuadas deberán ser aclaradas, complementadas y/o enmendadas en el cuerpo del documento, la documentación deberá ser presentada de acuerdo a lo establecido en la Disposición Final Primera del D.S. N° 3549 (2 CD’s con versiones editable y PDF, 2 DDJJ de EEIA-AI y 2 DDJJ de LASP), se otorga un plazo máximo de veinte (20) días hábiles, a partir de la fecha de notificación de acuerdo a lo establecido en el D.S. N° 3549. 
+
+Finalmente, se informa a Usted que se quedan 6 fojas, más 2 ejemplares del documento (2 CDs) para nuestro Archivo.
+
+Con este motivo, saludo atentamente.
+
+
+
+
+
+
+
+
+
+
+
+
+XBS/ALV/gzl/lvb/hje/jem/jrt
+HRE/2024-07957
+AOP-1671
+
+
+
+
+Página 1 de 2
+
+
+
+

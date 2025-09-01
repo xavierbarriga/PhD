@@ -1,0 +1,139 @@
+La Paz, 07 de agosto de 2024
+MHE-VMPDE-DGGSA-UPCSS/2024-1421
+
+
+
+Señor:
+Robert Iván Lino
+Representante Legal 
+YPFB ANDINA S.A.
+Av. José Estenssoro N°100
+Telf.: (591 - 3) 371 3000
+Santa Cruz. -
+
+
+Ref.: OBSERVACIONES EEIA-AE Y LASP AOP: “PERFORACIÓN DE POZOS YPC-EX1D, YPC-EX2D y YPC-EX3D E INSTALACIÓN DE FACILIDADES DE PRODUCCIÓN”, MUNICIPIO VILLAMONTES, PROVINCIA GRAN CHACO DEL DEPARTAMENTO TARIJA
+
+
+De mi consideración,
+
+Mediante la presente, en atención a su nota con cite GGL-641 GSA-256/2024, recepcionada en este Ministerio en fecha 15 de julio de 2024, en la que se adjunta el documento del proyecto de referencia, mismo que luego de ser revisado y evaluado, según lo estipulado en el D.S. N° 3549, envío las siguientes observaciones para su atención, aclaración, complementación y/o enmienda. 
+
+Resumen Ejecutivo
+1. Dentro del punto II.1 Justificación técnica, se deberá incluir información técnica relevante que permita justificar la ejecución del proyecto. Complementar.
+2. Se identifica que las coordenadas de ubicación de los componentes de la AOP son expresados utilizando punto (.) y coma (,). Uniformizar considerando el uso de la coma para decimales. Enmendar donde corresponda.
+3. El resumen ejecutivo presentado es extenso, se deberá incluir información más relevante del proyecto y del documento ambiental, la misma debe ser plasmada en un máximo de 3 hojas.
+
+Descripción del proyecto
+4. Se deberá complementar este capítulo considerando las observaciones emitidas en el resumen ejecutivo.
+5. Dentro del punto 1.1 Ubicación Geográfica del Proyecto, Figura 1.1 Ubicación del proyecto, se deberá mejorar la calidad de la imagen con la finalidad de visualizar todos los componentes del proyecto. Enmendar.
+6. En el mismo punto 1.1, Tabla 1.12 Coordenadas del trazo del ducto Troncal de 6’’ Colector M-500 al Colector M-600 y características del ducto, se deberá incluir información específica del tramo que atravesará el río Yapacaní.
+7. En el punto 1.1.1, tabla 1.1 Coordenadas de ubicación de los pozos previstos a perforar se deberá incluir la zona geográfica correspondiente. Asimismo, se deberá incluir un documento formato kmz con las coordenadas del proyecto. 
+8. En el punto 1.2.1 “Antecedentes” menciona que se tiene 10 pozos cerrados, indicar si los mismos cuentan con abandono y cierre técnico, completar.
+9. Dentro del punto 1.2.4 Alcance del proyecto, Tabla 1.59: Coordenadas de ubicación de los cruces especiales que atravesarán las facilidades a instalarse, se deberá incluir información del cruce del río Yapacaní.
+10. En el punto 1.2.4.3  “Instalación y operación de campamentos” se menciona que “... o se utilizaran facilidades existentes …” aclarar y respaldar si estas facilidades se encuentran aptas para soportar y si el tiempo de vida útil del proyecto. 
+11. En las Tablas 1.40, 1.41 y 1.42 se habla de “Volúmenes de recortes generados por tramo de perforación (BBL)”, “Volúmenes estimado de lodos residuales (BBL)” y “Volúmenes de Agua Residual a ser tratadas por el Método de Dewatering (BBL)” respectivamente, en ninguna de las anteriores mencionadas se puede observar la unidad de volumen. Señalar, indicar y corregir.
+12. En el punto 1.2.4.3.3. Campamento para tendido de líneas, menciona “El campamento base deberá ……., contará….”, enmendar. 
+13. En el punto 1.2.4.4.2. Habilitación de planchada y áreas de apoyo, fosa de quema, describir las medidas de seguridad industrial y ambiental con las que contará la misma. completar. 
+14. En el mismo punto, inciso c) Habilitación del área de Land Filling, ampliar el desarrollo el uso de este área para la AOP. completar. 
+15. Dentro del capítulo se hace mención a lo establecido dentro del Decreto Supremo N°28397, se deberá incluir los lineamientos establecidos dentro del Decreto Supremo N°5114 y reglamento. Complementar donde corresponda.
+16. 1.2.7.1. Abandono de pozos, se menciona la restauración con la correspondiente revegetación, debe mencionar que la misma se realizará con vegetación típica del lugar. completar donde corresponda. 
+17. Indicar las actividades a desarrollar en cruces especiales.
+18. En este punto también se debe describir los bancos de préstamo, buzones, origen de las fuentes de agua, PDA y PPA, los cuales deben formar también parte de la evaluación del documento. Complementar 
+
+Diagnóstico Ambiental y Social del Estado inicial existente del área del proyecto
+19. En el punto 2.1 se señala “...se recurrió a literatura cuya edición data más de 10 años de antigüedad …” siendo así esta información un incumplimiento a lo que señala la Resolución Administrativa VMABCCGDF N°028/2018, bajo este aspecto se recomienda buscar información actualizada en las entidades territoriales autónomas, responsables de la elaboración del PTDI (por ejemplo).
+20. En el punto 2.3.1. Metodología. Describir la metodología empleada para el relevamiento y procesamiento de la información tanto en el análisis y procesamiento de los datos, la determinación de los indicadores, el procesamiento de los mismos, la rigurosidad estadística, así como la determinación de la sensibilidad social en función a los resultados del procesamiento de datos.
+21. En el punto 2.4.2.5 “Áreas protegidas” se señala al “Anexo 4.11 Áreas protegidas”, revisando los anexos adjuntos el “Anexo 4.11” hace referencia a “Mapa de Puntos de Muestreo”. Corregir.
+22. Para la determinación del área de influencia directa, se deberá tomar en cuenta el trazo de las líneas de recolección y no solamente puntos de inicio y fin. Asimismo, se deberá incluir dentro del análisis las áreas sensibles (cursos de agua/ecología). Esta descripción debe estar dentro del capítulo correspondiente. Complementar.
+23. Dentro del punto 2.3.7.3 Inventario de cuerpos de agua, se hace mención al río Yapacacito, se deberá aclarar si se trata de otro cuerpo de agua adicional a los mencionados en el punto 2.3.7. Enmendar.
+24. Dentro del punto 2.3.7.3 Inventario de cuerpos de agua, se deberá complementar con la información de las fuentes de agua de las cuales se abastecen las poblaciones de los municipios de Yapacaní y San Juan.
+Identificación de Impactos
+25. En el código EC-01-06, menciona como atributo a la fauna terrestre y aves, en el efecto solo hace énfasis en la fauna terrestre. completar y/o enmendar. De la misma forma en los códigos que corresponda. 
+
+Análisis de Riesgos y Plan de Contingencias
+26. Considerando que dentro del alcance del proyecto se contará también con un generador eléctrico, incluir dicho aspecto dentro del Análisis de Riesgo y  Plan de Contingencias. 
+27. En el análisis de riesgo y plan de contingencias también se debe considerar los siguientes aspectos, la posible eventualidad de liberación incontrolada de gas debido a fallos en el control de la presión, trabajos en altura, derrumbes, ruidos y vibraciones, fallas en el equipo, entre otros. Complementar 
+28. Dentro del Plan de contingencias se debe incluir capacitaciones continuas y simulacros.
+29. Incluir dentro del Plan de Contingencias estrategias de comunicación y coordinación con autoridades, servicios de emergencia, etc.  
+30. Incluir una estimación de costos para la aplicación del plan de Contingencias 
+31. Incluir el listado de las capacitaciones y su respectivo cronograma.
+
+Evaluación de Impactos
+32. Se identifica que la valoración asignada para el impacto SU-02-04 (residuos sólidos no peligrosos) para la actividad: Instalación y operación de campamentos, fue valorada como “baja”. Evaluar y ajustar la valoración propuesto considerando que las características de la actividad puede presentar un impacto mayor al valorado por la cantidad de personas. Enmendar en este punto y donde corresponda.
+
+Propuestas de medidas de prevención y mitigación de Impactos Negativos
+
+33. En el punto 7.3.1.3 “Obras Civiles”, en el inciso c), Impacto residuos sólidos, plantear que las medidas de mitigación están enmarcadas bajo la Normativa Ambiental Vigente (Ley 755 y su respectivo reglamento). Corregir para todo los impactos que involucren residuos sólidos no peligrosos/peligrosos.
+34. En funciona las observaciones realizadas en el documento debe ser corregido este punto. 
+
+PPM 
+35. Las medidas de prevención y mitigación para los “residuos sólidos no peligrosos/peligrosos” deben estar enmarcadas bajo la Normativa Ambiental vigente (Ley 755 y su respectivo reglamento). Complementar.
+36. Para el atributo ambiental “Cambio en la calidad del Suelo” (código SU-01-04), como medida de mitigación plantean “Realizar un adecuado transporte y manejo de sustancias peligrosas, en vehículos adecuados y equipamiento con kit antiderrame” y como fecha de inicio hacen referencia “Al inicio de la actividad de movilización, traslado de personal y equipos”, Indicar por que se plantea de manera conjunta al traslado de personal y equipo y el transporte de sustancias peligrosas.
+37. Las fechas de inicio y conclusión declaradas en el PPM deben ser establecidas de manera que se permita suficiente tiempo para cumplir con el plazo de implementación, esto implica planificar con anticipación y prever cualquier posible retraso o desafío que pueda surgir durante la implementación. Además este  debe guardar relación y coherencia con el plazo de implementación y la medida de prevención y/o mitigación y evitar ambigüedades como se aprecia en el punto anterior, dicho aspecto debe ser revisado en toda la tabla para los diferentes atributos ambientales identificados y corregir donde corresponda.
+38. Dentro de la evaluación del PPM debe considerar también los siguientes aspectos, afectación a la fauna (atropellamiento), residuos sólidos en el PPA (lodos, residuos de los procesos de coagulación, floculación y filtración, Tóxicos peligrosos (emisión de cloro y otros productos químicos utilizados en la desinfección del agua en el PPA), aguas residuales en PPA (lavado de filtros, etc.), fragmentación de hábitats durante la construcción de caminos de acceso, ruidos y vibraciones, bancos de préstamos y buzones, entre otros. con sus respectivas medidas de mitigación las cuales tiene que plantear acciones concretas tendientes a eliminar los posibles impactos que podrían presentarse durante las diversas etapas de desarrollo de la AOP. Aspecto que debe ser revisado para todas las medidas de mitigación planteadas en el PPM, además estas deben guardar relación con los atributos ambientales y ser correlativos con los puntos 4, 6, 7, 8 y 11 de Anexo B
+
+Impactos Socioeconómico
+39. Incluir en este capítulo los impactos identificados en el proceso de consulta pública, identificarlos y realizar el análisis correspondiente.
+40. Incluir la evaluación de impactos sociales identificados por la construcción de caminos de acceso, derecho de vía de las líneas de recolección, bancos de préstamo, sistema de potabilización de agua (PPA) durante la etapa de ejecución. complementar 
+
+Análisis Costo beneficio
+41. El análisis de costo - beneficio del Estudio de Evaluación de Impactos Ambientales debe considerar los costos económicos, como los beneficios ambientales, sociales y económicos asociados con la implementación del proyecto y las medidas de mitigación propuestas en el EEIA, así como la evaluación cuantitativa del valor presente neto (VPN), relación Beneficio-Costo (B/C) y la Tasa Interna de Retorno (TIR)
+
+PASA
+42. Se identifica que los costos de seguimiento se encuentran en la unidad (Bs/día), se deberá enmendar este aspecto de tal manera que los costos sean puntuales.
+43. Para el impacto con código AG-03-12 el parámetro de verificación no se encuentra relacionado con la medida propuesta. Se aclara que los parámetros deben estar estrechamente relacionados con el impacto y la medida propuesta. Enmendar en este punto y donde corresponda.
+44. En la columna correspondiente a límites permisibles del PASA se debe incluir los parámetros de verificación establecidos en la normativa ambiental vigente (cantidad máxima ó mínima de una sustancia, o el nivel máximo de un factor ambiental permitido en el medio ambiente,  por ejemplo límites de gases de combustión, límites de descargas, límites de ruido, etc.), en función a los atributos ambientales identificados y las medidas de mitigación planteadas y no como se presenta en el documento la norma permisible . Corregir en toda la tabla 
+45. Los parámetros de verificación planteados en el punto PASA deben considerar también informes de monitoreo, comprobantes de entrega, facturas, planillas, registros, convenios, análisis de laboratorio, planillas de verificación, etc. Corregir donde corresponda.
+
+Programa de Cierre y Abandono
+46. Incluir medidas de restauración, especificar los lineamientos a seguir al momento del abandono de la planchada y camino de acceso.
+47. En el punto 12.3.1 Abandono definitivo especificar los lineamientos a seguir al momento del abandono de la planchada y caminos de acceso.
+48. En el punto 12.3.3 Restauración de áreas, se deberá considerar además las superficies de desmonte como la superficie total a ocupar y el área de desmonte que tendrá el camino de acceso, campamentos de obras civiles, campamento de perforación teniendo así un estimado.
+49. Para el punto 12.4 Costo de implementación, para la tabla 12.1 Inversión en etapa de abandono de pozos y restauración de áreas incluir las actividades de nivelación y restauración del terreno del abandono temporal.
+
+Consulta Pública
+50. Adjuntar el documento de divulgación utilizado en la consulta pública. 
+
+Indicadores de vacíos de información
+51. En este punto debe indicar de manera clara y puntual las herramientas y metodologías utilizadas para identificar los vacíos de información. complementar 
+52.  Dentro del análisis de vacíos de información se debe incluir también la línea base, aspectos socioeconómicos, entre otros. Complementar
+
+LASP
+53. El Análisis de Riesgo y Plan de Contingencias del documento de la LASP debe ser específico y puntual solo para el manejo de sustancias peligrosas, conforme lo establece la Resolución Administrativa VMABCCGDF Nº 007/13 del Ministerio de Medio Ambiente y Agua
+
+Anexos
+54. Si bien se incluye el documento KMZ de los componentes del proyecto, se deberá incluir la determinación de áreas de influencia directa e indirecta, así como la ubicación de los puntos de muestreo y las tomas de agua a ser aprovechadas por el proyecto.
+55. Incluir en el documento la ubicación de los bancos de préstamo, buzones, área de landfarming en formato KMZ, KML y shp
+56. Considerando que en el PPM-PASA se hace referencia a uso de pozos de agua, incluir en un anexo los estudios hidrogeológicos para determinar la capacidad de extracción sostenible del pozo subterráneo.
+57. El Sr. Evelio Árbitro Cayó con RENCA N° 134790 corresponde a la categoría B, por lo que no está habilitado según su categoría para la elaboración de EEIA’s, conforme lo establece el Art 17 del Reglamento de Registro Nacional de Consultoría Ambiental (RENCA) 
+58. Incluir los RENCAS vigentes de todo el equipo multidisciplinario que participó en la elaboración del documento, conforme lo establece el parágrafo II del Artículo 9 del RENCA. Además, estos deben estar habilitados para la elaboración de EIA's.  
+Otros aspectos relevantes
+59. Mejorar la calidad de las imágenes y tablas pegadas como imágenes de todo el documento.
+Realizar un control de calidad al documento a ser presentado ante esta instancia (respuestas a observaciones), verificando que no exista contradicciones y variación de información en los diferentes capítulos y los respaldos presentados, el mismo que debe mantener una trazabilidad desde el inicio hasta el final del mismo incluido los anexos.
+
+Las respuestas a observaciones deben ser presentadas en una tabla (formato digital editable) indicando de manera puntual cómo y dónde se realizaron las correcciones. 
+
+Asimismo, adjuntar al documento una copia simple de la presente nota y voucher de Courrier con la fecha y sello de recepción. 
+
+Asimismo, considerar que el equipo de consultores ambientales y el Representante Legal tienen la obligación de responder todas las observaciones a fin de evitar la devolución del documento presentado.
+
+Las observaciones efectuadas deberán ser aclaradas, complementadas y/o enmendadas en el cuerpo del documento, la documentación deberá ser presentada de acuerdo a lo establecido en la Disposición Final Primera del D.S. N° 3549 (2 CD’s con versiones editable y PDF, 2 DDJJ de la Actualización), se otorga un plazo máximo de veinte (20) días hábiles, a partir de la fecha de notificación de acuerdo a lo establecido en el D.S. N° 3549. 
+
+Finalmente, se informa a Usted que se quedan 8 fojas (2 formularios de presentación, 2 declaraciones juradas, 2 formularios LASP y 2 Memoriales LASP, más 2 ejemplares del documento (2 CDs) para nuestro Archivo.
+
+Con este motivo, saludo atentamente.
+
+
+
+
+
+
+XBS/ALV/jrmb/gzl/dah/fac/rcc
+HRE/2024-09725
+AOP-1857
+
+
+Página 2 de 2
+      
+
