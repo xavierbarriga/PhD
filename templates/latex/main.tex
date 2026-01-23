@@ -1,0 +1,133 @@
+% Main LaTeX file for PhD Thesis
+\documentclass[12pt,a4paper,twoside,openright]{book}
+
+% Encoding and language
+\usepackage[utf8]{inputenc}
+\usepackage[spanish,english]{babel}
+
+% Margins and layout
+\usepackage{geometry}
+\geometry{
+    a4paper,
+    left=3cm,
+    right=2.5cm,
+    top=2.5cm,
+    bottom=2.5cm
+}
+
+% Typography
+\usepackage{microtype}
+\usepackage{setspace}
+\onehalfspacing
+
+% Mathematics
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{mathtools}
+
+% Graphics and figures
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{subcaption}
+\graphicspath{{../../figures/}}
+
+% Tables
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{longtable}
+
+% Colors
+\usepackage{xcolor}
+\definecolor{linkcolor}{RGB}{0,0,139}
+
+% Hyperlinks
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=linkcolor,
+    citecolor=linkcolor,
+    urlcolor=linkcolor,
+    bookmarksnumbered=true,
+    pdftitle={PhD Thesis},
+    pdfauthor={Xavier Barriga}
+}
+
+% Bibliography
+\usepackage[style=numeric,sorting=none,backend=bibtex]{biblatex}
+\addbibresource{../../references/bibliography.bib}
+
+% Code listings (if needed)
+\usepackage{listings}
+\lstset{
+    basicstyle=\ttfamily\small,
+    breaklines=true,
+    frame=single,
+    numbers=left,
+    numberstyle=\tiny,
+    captionpos=b
+}
+
+% Custom commands
+\newcommand{\TODO}[1]{\textcolor{red}{TODO: #1}}
+
+% Theorem environments
+\newtheorem{theorem}{Theorem}[chapter]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Document begins
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+% Front matter
+\frontmatter
+
+% Title page
+\include{frontmatter/titlepage}
+
+% Abstract
+\include{frontmatter/abstract}
+
+% Dedication (optional)
+% \include{frontmatter/dedication}
+
+% Acknowledgments (optional)
+% \include{frontmatter/acknowledgments}
+
+% Table of contents
+\tableofcontents
+
+% List of figures
+\listoffigures
+
+% List of tables
+\listoftables
+
+% Main matter
+\mainmatter
+
+% Chapters
+\include{chapters/01-introduction}
+\include{chapters/02-literature-review}
+\include{chapters/03-methodology}
+\include{chapters/04-results}
+\include{chapters/05-discussion}
+\include{chapters/06-conclusions}
+
+% Appendices
+\appendix
+\include{appendices/appendix-a}
+
+% Back matter
+\backmatter
+
+% Bibliography
+\printbibliography
+
+\end{document}

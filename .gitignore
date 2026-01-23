@@ -1,0 +1,91 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+venv/
+env/
+ENV/
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# LaTeX
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.log
+*.lot
+*.out
+*.toc
+*.synctex.gz
+*.pdf_tex
+*.nav
+*.snm
+*.vrb
+*.bcf
+*.run.xml
+*.xdv
+
+# R
+.Rhistory
+.RData
+.Rproj.user
+
+# Data files (large files should not be committed)
+*.csv
+*.xlsx
+*.xls
+*.dat
+*.h5
+*.hdf5
+*.pickle
+*.pkl
+!data/external/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+*~
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Credentials and sensitive data
+.env
+*.key
+*.pem
+credentials.json
+secrets.yaml
+
+# Results (can be regenerated)
+results/*
+!results/.gitkeep
+!results/tables/.gitkeep
+!results/plots/.gitkeep
+!results/statistics/.gitkeep

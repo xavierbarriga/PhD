@@ -1,0 +1,21 @@
+name: phd-thesis
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - scipy
+  - matplotlib
+  - seaborn
+  - jupyter
+  - jupyterlab
+  - scikit-learn
+  - statsmodels
+  - pip
+  - pip:
+    - plotly
+    - python-dotenv
+    - sphinx
+    - sphinx-rtd-theme
